@@ -1,70 +1,115 @@
 {
- "as_of": "2026-11-28T14:50:19Z",
+ "as_of": "2026-11-29T14:50:34Z",
  "threshold_rio": 100000,
  "window_days": 30,
- "window_start": "2026-10-29T14:50:19Z",
+ "window_start": "2026-10-30T14:50:34Z",
  "source": "Public keyless endpoints, see fetch_large_transfers.py. Labels from holders.json and known bridge, module and treasury addresses.",
  "chains": {
   "bnb": {
-   "cursor": 136249476,
+   "cursor": 136441451,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1793285419,
-   "updated": "2026-11-28T14:50:19Z",
-   "seconds": 2.3
+   "coverage_from": 1793371834,
+   "updated": "2026-11-29T14:50:34Z",
+   "seconds": 7.2
   },
   "eth": {
-   "cursor": 26514437,
+   "cursor": 26521620,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1793285419,
-   "updated": "2026-11-28T14:50:19Z",
-   "seconds": 0.9
+   "coverage_from": 1793371834,
+   "updated": "2026-11-29T14:50:34Z",
+   "seconds": 3.6
   },
   "base": {
-   "cursor": 63435312,
+   "cursor": 63867423,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1793285419,
-   "updated": "2026-11-28T14:50:19Z",
-   "seconds": 0.7
+   "coverage_from": 1793371834,
+   "updated": "2026-11-29T14:50:34Z",
+   "seconds": 1.6
   },
   "solana": {
    "cursor": "p5YBLtzoKYC5UurKTiG2doGKKXRcYDVgUCPY5n7upcCiarPQxKueUAYCcEjkXyYMAMGirsvbkGmGtbkb1cHNPfr",
    "source": "https://api.mainnet-beta.solana.com",
    "status": "ok",
-   "coverage_from": 1793285419,
-   "updated": "2026-11-28T14:50:19Z",
-   "seconds": 1.1
+   "coverage_from": 1793371834,
+   "updated": "2026-11-29T14:50:34Z",
+   "seconds": 0.4
   },
   "algorand": {
-   "cursor": 67385682,
+   "cursor": 67416981,
    "source": "https://mainnet-idx.algonode.cloud",
    "status": "ok",
-   "coverage_from": 1793285419,
-   "updated": "2026-11-28T14:50:19Z",
-   "seconds": 0.1
+   "coverage_from": 1793371834,
+   "updated": "2026-11-29T14:50:34Z",
+   "seconds": 0.2
   },
   "stellar": {
-   "cursor": 65718271,
+   "cursor": 65735554,
    "source": "https://rpc.lightsail.network",
    "status": "ok",
    "coverage_from": 1793450304,
-   "updated": "2026-11-28T14:50:19Z",
-   "seconds": 0.6
+   "updated": "2026-11-29T14:50:34Z",
+   "seconds": 1.8
   },
   "native": {
-   "cursor": 20779961,
+   "cursor": 20795055,
    "source": "https://rpc.realio.network",
-   "block_time_s": 5.638,
-   "exact_time_from_height": 20679961,
+   "block_time_s": 5.651,
+   "exact_time_from_height": 20695055,
    "status": "ok",
-   "coverage_from": 1793285419,
-   "updated": "2026-11-28T14:50:19Z",
-   "seconds": 0.7
+   "coverage_from": 1793371834,
+   "updated": "2026-11-29T14:50:34Z",
+   "seconds": 2.4
   }
  },
  "transfers": [
+  {
+   "id": "native:7CF5B65846072FD4E6D815EBF75F910F1C3FED4ADCA0C92673CA0342D3BAF655:0:1",
+   "chain": "native",
+   "ts": 1795938019,
+   "amount": 100000.0,
+   "from": "realio1zlefkpe3g0vvm9a4h0jf9000lmqutlh9jzcavp",
+   "to": "realio1suegvq76k9pz3qh6lr6awq7ttw3hyq4um45pje",
+   "tx": "7CF5B65846072FD4E6D815EBF75F910F1C3FED4ADCA0C92673CA0342D3BAF655",
+   "block": 20790479,
+   "msg": "MsgBridgeIn",
+   "src_tx": "0x6769e85bc77d63e4b5d22b831de45937b0828b885994fa2a6c1b3261d7b5b2f8",
+   "kind": "bridge_in",
+   "from_label": "Bridge mint",
+   "to_label": null,
+   "pair": "eth:0x6769e85bc77d63e4b5d22b831de45937b0828b885994fa2a6c1b3261d7b5b2f8:32",
+   "pair_exact": true
+  },
+  {
+   "id": "eth:0x6769e85bc77d63e4b5d22b831de45937b0828b885994fa2a6c1b3261d7b5b2f8:32",
+   "chain": "eth",
+   "ts": 1795937951,
+   "amount": 100000.0,
+   "from": "0x87328603dab1422882faf8f5d703cb5ba37202bc",
+   "to": "0x0000000000000000000000000000000000000000",
+   "tx": "0x6769e85bc77d63e4b5d22b831de45937b0828b885994fa2a6c1b3261d7b5b2f8",
+   "block": 26519471,
+   "kind": "bridge_out",
+   "from_label": null,
+   "to_label": "Bridge burn",
+   "pair": "native:7CF5B65846072FD4E6D815EBF75F910F1C3FED4ADCA0C92673CA0342D3BAF655:0:1",
+   "pair_exact": true
+  },
+  {
+   "id": "eth:0xa2478664809a52f09c1b579dc398312667048471812a2b9c6262a9b9b011a5c4:578",
+   "chain": "eth",
+   "ts": 1795885331,
+   "amount": 110272.84,
+   "from": "0xddce5918f67c7d1998b728b7463943385439bba1",
+   "to": "0xf61ef89ba5b5f16d1c6432fa2673f732477d3eb7",
+   "tx": "0xa2478664809a52f09c1b579dc398312667048471812a2b9c6262a9b9b011a5c4",
+   "block": 26515098,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
   {
    "id": "bnb:0x6f6b0539c4f9cd7d706ee0e88daf7e40bcf9a6527b42dbda2e647905f72507f2:183",
    "chain": "bnb",
