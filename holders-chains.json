@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "source": "Read from public keyless endpoints: Algorand indexer asset balances, Stellar Horizon accounts by asset, Solana getProgramAccounts on the Token-2022 mint aggregated by owner, and Base ERC-20 Transfer logs netted per address and reconciled against on-chain total supply.",
   "notes": {
     "counting": "total counts addresses with a balance above zero, the same definition used for every other chain.",
@@ -10,33 +10,33 @@
   },
   "chains": {
     "algorand": {
-      "total": 4326,
+      "total": 4325,
       "gte_100": 1355,
       "gte_1k": 767,
       "gte_10k": 151,
       "gte_100k": 10,
-      "opted_in": 27852
+      "opted_in": 27851
     },
     "stellar": {
-      "total": 3111,
-      "gte_100": 1060,
-      "gte_1k": 482,
-      "gte_10k": 215,
+      "total": 3105,
+      "gte_100": 1056,
+      "gte_1k": 479,
+      "gte_10k": 212,
       "gte_100k": 90,
-      "trustlines": 14933
+      "trustlines": 14927
     },
     "solana": {
-      "total": 983,
-      "gte_100": 395,
-      "gte_1k": 153,
+      "total": 985,
+      "gte_100": 397,
+      "gte_1k": 154,
       "gte_10k": 31,
       "gte_100k": 0,
-      "token_accounts": 2309
+      "token_accounts": 2311
     },
     "base": {
-      "total": 357,
+      "total": 356,
       "gte_100": 104,
-      "gte_1k": 55,
+      "gte_1k": 54,
       "gte_10k": 9,
       "gte_100k": 1,
       "history": [
@@ -199,9 +199,33 @@
           "gte_1k": 55,
           "gte_10k": 9,
           "gte_100k": 1
+        },
+        {
+          "month": "2027-05",
+          "total": 357,
+          "gte_100": 104,
+          "gte_1k": 54,
+          "gte_10k": 9,
+          "gte_100k": 1
+        },
+        {
+          "month": "2027-06",
+          "total": 356,
+          "gte_100": 104,
+          "gte_1k": 54,
+          "gte_10k": 9,
+          "gte_100k": 1
+        },
+        {
+          "month": "2027-07",
+          "total": 356,
+          "gte_100": 104,
+          "gte_1k": 54,
+          "gte_10k": 9,
+          "gte_100k": 1
         }
       ],
-      "transfers": 6700,
+      "transfers": 6747,
       "supply_delta_pct": 0.0
     }
   }
