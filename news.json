@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-30T06:46:20Z",
+ "updated": "2026-11-30T06:46:28Z",
  "days": [
+  {
+   "date": "2026-11-27",
+   "items": [
+    {
+     "project": "Realio",
+     "title": "Staking rewards can only be claimed by the wallet that earned them, Derek says",
+     "text": "Asked who receives the staking rewards earned while the network kept running, Derek says that if a wallet stayed staked and its validator stayed online, the rewards can only be claimed by that wallet. No one else can claim them.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66605,
+       "ts": "2026-11-27T19:10:00Z"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-26",
    "items": [
@@ -909,10 +927,6 @@
      "topic": "stock-tokenization-views"
     }
    ]
-  },
-  {
-   "date": "2026-10-28",
-   "items": []
   }
  ]
 }
