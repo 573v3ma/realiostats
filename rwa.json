@@ -1,6 +1,35 @@
 {
- "updated": "2026-11-30T06:48:31Z",
+ "updated": "2026-11-30T06:48:39Z",
  "days": [
+  {
+   "date": "2026-11-28",
+   "items": [
+    {
+     "tag": "CHAIN",
+     "title": "Binance plans a tokenized IPO program for onchain share issuance once regulators approve",
+     "why": "An exchange-run issuance desk in the BNB ecosystem, where RIO trades, would compete with Freehold's Tokenization Studio for the same issuers.",
+     "source": {
+      "outlet": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he",
+      "published": "2026-11-27T13:44:00Z"
+     },
+     "score": 2,
+     "topic": "binance-tokenized-ipo"
+    },
+    {
+     "tag": "MARKET",
+     "title": "Tokenized-stock holder addresses grow 33.8x to 6.3 million, mostly on BNB Chain and Solana",
+     "why": "Buyers of tokenized products are already active on the chains RIO lives on, which is the audience Freehold needs to reach with tokenized property instead of stocks.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/investing/63622",
+      "published": "2026-11-27T13:24:18Z"
+     },
+     "score": 1,
+     "topic": "tokenized-stock-holders"
+    }
+   ]
+  },
   {
    "date": "2026-11-27",
    "items": [
