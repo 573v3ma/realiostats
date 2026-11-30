@@ -1,6 +1,72 @@
 {
- "updated": "2026-11-30T06:46:01Z",
+ "updated": "2026-11-30T06:46:10Z",
  "days": [
+  {
+   "date": "2026-11-25",
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Realio Claims Dashboard is live in Freehold for holders hit by the August 25 incident",
+     "text": "Affected legacy platform users can now register claims, including eligible staked coins, in the Freehold app after full KYC and with access to their legacy account email. Registration is the first step; ownership proof comes later. Derek says secured staked wallets will be returned first.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "realio_network",
+       "id": "2125676600314229193",
+       "ts": "2026-11-25T19:40:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7199,
+       "ts": "2026-11-25T17:46:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7201,
+       "ts": "2026-11-25T18:55:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "freehold-claims-portal"
+    },
+    {
+     "project": "Realio",
+     "title": "Derek: filing a claim is separate from recovering the stolen assets",
+     "text": "Derek says a claim records what was lost, while getting stolen assets back is a separate matter. The team does not hold the stolen funds and cannot simply replace them, but has committed to working and spending resources on recovery.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7181,
+       "ts": "2026-11-25T15:28:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7194,
+       "ts": "2026-11-25T16:37:00Z"
+      }
+     ],
+     "topic": "incident-recovery-stolen-rio"
+    },
+    {
+     "project": "Freehold",
+     "title": "Freehold Collection early-access list is open ahead of the garage launch",
+     "text": "Freehold says early-access members will see each vehicle's specs, documentation and terms before anyone else when the Freehold Collection opens. The list is open now; the collection itself has not launched yet.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "freehold_wallet",
+       "id": "2125623115954995362",
+       "ts": "2026-11-25T16:10:17Z"
+      }
+     ],
+     "topic": "freehold-collection-waitlist"
+    }
+   ]
+  },
   {
    "date": "2026-11-24",
    "items": [
@@ -796,10 +862,6 @@
      "topic": "freehold-tokenization-studio"
     }
    ]
-  },
-  {
-   "date": "2026-10-26",
-   "items": []
   }
  ]
 }
