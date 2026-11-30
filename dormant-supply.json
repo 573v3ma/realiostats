@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-23",
+ "as_of": "2026-11-30",
  "source": "Full ERC-20 transfer history of 0x94a8b4ee5cd64c79d0ee816f467ea73009f51aa0 via Alchemy getAssetTransfers; migration mints are the mass zero-address mints of 30-31 Oct 2024; dead (silent) = outgoing nonce unchanged since the migration block on both BNB Chain and Ethereum.",
  "chains": {
   "bnb": {
@@ -10,11 +10,11 @@
    "recipients": 18573,
    "migrated_rio": 75672254,
    "never_moved": {
-    "wallets": 9496,
-    "rio": 8142336,
+    "wallets": 9492,
+    "rio": 8137028,
     "gte_100": {
-     "wallets": 2933,
-     "rio": 8061237
+     "wallets": 2930,
+     "rio": 8055996
     },
     "gte_10k": {
      "wallets": 148,
@@ -149,16 +149,16 @@
     },
     {
      "month": "2026-11",
-     "wallets": 9496,
-     "rio": 8142336
+     "wallets": 9492,
+     "rio": 8137028
     }
    ],
    "silent": {
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-30",
     "scope": "bnb+ethereum",
-    "candidates": 1579,
-    "wallets": 986,
-    "rio": 2675621,
+    "candidates": 1575,
+    "wallets": 983,
+    "rio": 2674720,
     "gte_10k": {
      "wallets": 53,
      "rio": 1623864
@@ -182,6 +182,12 @@
      "scope": "bnb+ethereum",
      "wallets": 986,
      "rio": 2675621
+    },
+    {
+     "date": "2026-11-30",
+     "scope": "bnb+ethereum",
+     "wallets": 983,
+     "rio": 2674720
     }
    ]
   },
@@ -194,11 +200,11 @@
    "recipients": 32302,
    "migrated_rio": 60565100,
    "never_moved": {
-    "wallets": 17517,
-    "rio": 18184039,
+    "wallets": 17502,
+    "rio": 18172755,
     "gte_100": {
-     "wallets": 10160,
-     "rio": 17999896
+     "wallets": 10148,
+     "rio": 17988697
     },
     "gte_10k": {
      "wallets": 340,
@@ -333,16 +339,16 @@
     },
     {
      "month": "2026-11",
-     "wallets": 17517,
-     "rio": 18184039
+     "wallets": 17502,
+     "rio": 18172755
     }
    ],
    "silent": {
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-30",
     "scope": "bnb+ethereum",
-    "candidates": 4089,
-    "wallets": 3792,
-    "rio": 5932547,
+    "candidates": 4085,
+    "wallets": 3787,
+    "rio": 5931597,
     "gte_10k": {
      "wallets": 96,
      "rio": 2230036
@@ -366,6 +372,12 @@
      "scope": "bnb+ethereum",
      "wallets": 3792,
      "rio": 5932547
+    },
+    {
+     "date": "2026-11-30",
+     "scope": "bnb+ethereum",
+     "wallets": 3787,
+     "rio": 5931597
     }
    ]
   }
