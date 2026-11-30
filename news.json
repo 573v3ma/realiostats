@@ -1,6 +1,10 @@
 {
- "updated": "2026-11-30T06:46:28Z",
+ "updated": "2026-11-30T06:46:37Z",
  "days": [
+  {
+   "date": "2026-11-28",
+   "items": []
+  },
   {
    "date": "2026-11-27",
    "items": [
@@ -882,51 +886,6 @@
   {
    "date": "2026-10-30",
    "items": []
-  },
-  {
-   "date": "2026-10-29",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Freehold tells its waitlist to watch their inbox for updates coming soon",
-     "text": "Freehold posted a reminder that people on its list should keep an eye on their inbox for updates coming soon. No details or date were given.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2115484497215164835",
-       "ts": "2026-10-28T16:43:02Z"
-      }
-     ],
-     "topic": "freehold-waitlist"
-    },
-    {
-     "project": "Realio",
-     "title": "Derek explains why large companies resist third-party tokenized stocks",
-     "text": "Asked about companies objecting to their stock being tokenized on an exchange, Derek says they see no benefit in a tokenized version they cannot control or see into, only added risk. He adds that Robinhood's stock tokens are not available to US persons.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65279,
-       "ts": "2026-10-28T16:31:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65279,
-       "ts": "2026-10-28T16:31:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65282,
-       "ts": "2026-10-28T17:21:00Z"
-      }
-     ],
-     "topic": "stock-tokenization-views"
-    }
-   ]
   }
  ]
 }
