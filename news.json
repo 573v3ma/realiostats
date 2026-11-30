@@ -1,21 +1,62 @@
 {
- "updated": "2026-11-30T17:26:48Z",
+ "updated": "2026-11-30T23:28:00Z",
  "days": [
   {
    "date": "2026-11-30",
    "items": [
     {
      "project": "Freehold",
-     "title": "Claims dashboard: the claim option is greyed out for every user for now",
-     "text": "Holders who registered in the Realio Claims Dashboard asked why the claim option is greyed out. Derek says it is greyed out for everyone, so no claims can be completed yet. No timing was given.",
+     "title": "Claims Dashboard: greyed-out Claim button is expected, login issues being fixed",
+     "text": "Realio says some users are not receiving the verification code and some cannot access their legacy Realio Investment Platform password, and the team is working on both. Derek confirms the Claim button is greyed out for everyone for now. Timing will be shared once confirmed.",
      "sources": [
+      {
+       "kind": "x",
+       "handle": "realio_network",
+       "id": "2127459603499642880",
+       "ts": "2026-11-30T17:47:50Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66820,
+       "ts": "2026-11-30T17:45:00Z"
+      },
       {
        "kind": "tg",
        "chat": "Freehold Official",
        "msg": 7303,
        "ts": "2026-11-30T17:17:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66832,
+       "ts": "2026-11-30T22:32:00Z"
       }
-     ]
+     ],
+     "key": true,
+     "topic": "freehold-claims-portal"
+    },
+    {
+     "project": "Realio",
+     "title": "Algorand and Stellar bridging comes after stakers get their wallets back",
+     "text": "Derek says v1 app stakers were prioritised because there are far more of them, and Algorand and Stellar bridging solutions will be implemented after stakers get their wallets back. Holders on Algorand have no action to take for now.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "derekboirun",
+       "id": "2127508843882234004",
+       "ts": "2026-11-30T21:03:30Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66826,
+       "ts": "2026-11-30T19:10:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "algorand-stellar-holders"
     }
    ]
   },
