@@ -1,6 +1,10 @@
 {
- "updated": "2026-11-30T06:46:46Z",
+ "updated": "2026-11-30T06:46:54Z",
  "days": [
+  {
+   "date": "2026-11-30",
+   "items": []
+  },
   {
    "date": "2026-11-29",
    "items": []
@@ -860,32 +864,6 @@
   {
    "date": "2026-11-01",
    "items": []
-  },
-  {
-   "date": "2026-10-31",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Bridges are now live in the Freehold mobile app, starting with RIO and Base",
-     "text": "Freehold says bridges are live, beginning with RIO and Base bridges. More tokens and networks will roll out in phases, and each one will be announced when it goes live. Derek told the Freehold group to update the app and try it.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2116268509458276646",
-       "ts": "2026-10-30T20:38:25Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 6869,
-       "ts": "2026-10-30T20:31:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-bridges"
-    }
-   ]
   }
  ]
 }
