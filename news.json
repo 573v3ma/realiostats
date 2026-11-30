@@ -1,6 +1,76 @@
 {
- "updated": "2026-11-30T06:46:10Z",
+ "updated": "2026-11-30T06:46:20Z",
  "days": [
+  {
+   "date": "2026-11-26",
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Claims: this stage links legacy accounts to Freehold, claim processing comes after",
+     "text": "Derek confirms a holder's reading of the claims process: the current stage only links old Realio platform accounts to new Freehold accounts. The team will then work through the submitted claims to complete them. No timing was given.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66568,
+       "ts": "2026-11-26T19:17:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "freehold-claims-portal"
+    },
+    {
+     "project": "Freehold",
+     "title": "Claims dashboard: update the Freehold app to see it; Land pixels not yet listed",
+     "text": "Derek tells holders who cannot find the Claims Dashboard to update the Freehold app. Asked why Land pixels are missing from the dashboard, he says few users exported keys and held non-v1 assets, but the team will look at it.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7236,
+       "ts": "2026-11-26T01:14:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7235,
+       "ts": "2026-11-26T01:13:00Z"
+      }
+     ]
+    },
+    {
+     "project": "Freehold",
+     "title": "Claim support: no general email issue, open a ticket; Telegram is not a support channel",
+     "text": "Eduardo says there is no general problem with the email verification code: most emails arrive, and some get flagged by mail providers. Users who get no email should open a support ticket. Derek adds that Telegram is not a support channel and that support comments in the Freehold group will be deleted.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66541,
+       "ts": "2026-11-26T15:03:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66546,
+       "ts": "2026-11-26T15:15:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66572,
+       "ts": "2026-11-26T19:58:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7273,
+       "ts": "2026-11-26T19:19:00Z"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-25",
    "items": [
@@ -843,25 +913,6 @@
   {
    "date": "2026-10-28",
    "items": []
-  },
-  {
-   "date": "2026-10-27",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Freehold: investor whitelist and transfer rules for tokens kept on-chain",
-     "text": "Freehold says issuers can whitelist investors and set transfer rules, with the record of who holds a token and how much kept on-chain instead of in a spreadsheet. Getting started is free.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2114775210012619193",
-       "ts": "2026-10-26T17:44:35Z"
-      }
-     ],
-     "topic": "freehold-tokenization-studio"
-    }
-   ]
   }
  ]
 }
