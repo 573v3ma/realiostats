@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-30T23:28:00Z",
+ "updated": "2026-12-01T05:28:06Z",
  "days": [
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "project": "Realio",
+     "title": "Derek says Realio is now mostly EVM focused, not Algorand",
+     "text": "Asked whether Realio still uses Algorand tokens, Derek replied not really and said the project is mostly EVM focused now.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66838,
+       "ts": "2026-12-01T02:19:00Z"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "items": [
@@ -915,10 +933,6 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-01",
-   "items": []
   }
  ]
 }
