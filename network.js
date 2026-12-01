@@ -214,6 +214,38 @@ function stakeFlow(a, b) {
   return delegatedStake(sb, withInactive) - delegatedStake(sa, withInactive);
 }
 
+/* The same flow split by token. The headline adds RIO, RST and DSTRX together,
+   which invites reading every move as RIO: on 30 Nov 2026 a +3.0M day that was
+   entirely DSTRX, landing while ~2.2M RIO was being bridged to native, got
+   reported as "bridged RIO counted as staked". pool_by_denom is the multistaking
+   module's balance per token (bonded + unbonding + stake on inactive
+   validators), so its change is each token's flow, except that an unstake
+   leaves it when its unbonding completes rather than when it starts. The parts
+   can therefore differ a little from the headline for up to unbonding_time
+   after a large unstake. Balances telescope, so a multi-day window is simply
+   last minus first. */
+const FLOW_TOKENS = ["RIO", "DSTRX", "RST"];
+function tokenFlow(a, b) {
+  const pa = a && a.staking && a.staking.pool_by_denom;
+  const pb = b && b.staking && b.staking.pool_by_denom;
+  if (!Array.isArray(pa) || !Array.isArray(pb) || !pa.length || !pb.length || a === b) return null;
+  const amt = (p, l) => p.filter(x => x.label === l).reduce((s, x) => s + x.amount, 0);
+  return FLOW_TOKENS.map(l => ({ label: l, d: amt(pb, l) - amt(pa, l) }));
+}
+const FLOW_NOISE = 500;   // below this many tokens a move reads as 0
+const fmtFlowAmt = d => {
+  const a = Math.abs(d), s = d > 0 ? "+" : "-";
+  if (a < FLOW_NOISE) return "0";
+  if (a < 999500) return s + Math.round(a / 1e3) + "k";
+  return s + (a / 1e6).toFixed(2) + "M";
+};
+const tokenSplit = parts => !parts ? "" :
+  // Nested inside the chip's .cx: .flow-row3 chips are a 3-row subgrid, so a
+  // fourth child would overlap the caption.
+  `<div style="margin-top:4px">` + parts.map(p =>
+    `${p.label} <span class="chg ${flowCls(Math.abs(p.d) < FLOW_NOISE ? 0 : p.d)}">${fmtFlowAmt(p.d)}</span>`
+  ).join(" · ") + `</div>`;
+
 function renderStakingFlow(hist, tradableTotal) {
   const wrap = document.getElementById("staking");
   if (!wrap || !Array.isArray(hist) || hist.length === 0) return;
@@ -266,12 +298,12 @@ function renderStakingFlow(hist, tradableTotal) {
         <div class="cv chg ${netDay == null ? "flat" : flowCls(netDay)}">${netDay == null ? "—" : flowStr(netDay)}</div>
         <div class="cx">${netDay == null
             ? "need a second reading"
-            : (netDay >= 0 ? "staked more than unstaked" : "unstaked more than staked") + " vs the previous snapshot"}</div></div>`
+            : (netDay >= 0 ? "staked more than unstaked" : "unstaked more than staked") + " vs the previous snapshot"}${tokenSplit(tokenFlow(prev, latest))}</div></div>`
     + `<div class="chip"><div class="cn">Net flow${days ? " · " + days + "d" : ""}</div>
         <div class="cv chg ${flowCls(netTotal)}">${rows.length > 1 ? flowStr(netTotal) : "—"}</div>
         <div class="cx">${rows.length > 1
             ? (netTotal >= 0 ? "more staked than unstaked" : "more unstaked than staked") + " over the last " + days + " days"
-            : "tracking just started, check back tomorrow"}</div></div>`
+            : "tracking just started, check back tomorrow"}${rows.length > 1 ? tokenSplit(tokenFlow(base30, latest)) : ""}</div></div>`
     + `<div class="chip"><div class="cn">Unbonding queue</div><div class="cv">${unbonding >= 1e5 ? fmtM(M(unbonding)) : fmtFull(unbonding)} <span style="font-size:.55em;font-weight:500;color:var(--muted)">${unbondPctBonded != null ? "(" + unbondPctBonded.toFixed(unbondPctBonded < 1 ? 2 : 1) + "% of bonded)" : ""}</span></div>
         <div class="cx">liquid again within ${st.unbonding_time ? Math.round(parseInt(st.unbonding_time) / 86400) : 7} days</div></div>`;
 
@@ -361,7 +393,10 @@ function renderStakingFlow(hist, tradableTotal) {
     + "Top: total bonded weight. Bottom: net staking each day, the change in stake still delegated (to active or inactive "
     + "validators), so a validator being jailed or leaving the active set lowers the top line without counting as an outflow. "
     + "Rewards are not auto-bonded on Realio, so moves here are real delegation activity, not compounding. Net only: a day of "
-    + "heavy staking and unstaking that cancels out looks flat.";
+    + "heavy staking and unstaking that cancels out looks flat. "
+    + "The line under each net flow splits it by token, from the staking module's balance of each one. RIO bridged to "
+    + "native only shows up there once it is delegated. An unstake leaves that balance when its unbonding finishes "
+    + "rather than when it starts, so for a week after a large unstake the split can differ a little from the total.";
 }
 
 /* Dollar value of the bonded base at current prices. Bonded weight is a mix of
