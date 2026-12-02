@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-02T17:29:24Z",
+ "updated": "2026-12-02T17:29:36Z",
  "days": [
   {
    "date": "2026-12-02",
-   "items": []
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Claims Dashboard: email verification option coming for users without legacy passwords",
+     "text": "The team is building a way to connect a legacy Realio Investment Platform account to the Claims Dashboard with a code sent to the registered email, so the original password is no longer needed. It will be announced when ready. Only use the official Freehold apps and ignore anyone offering claim help.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "realio_network",
+       "id": "2128133593582981577",
+       "ts": "2026-12-02T14:26:02Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66861,
+       "ts": "2026-12-02T14:23:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "freehold-claims-portal"
+    }
+   ]
   },
   {
    "date": "2026-12-01",
