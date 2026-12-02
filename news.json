@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:29:36Z",
+ "updated": "2026-12-02T23:29:11Z",
  "days": [
   {
    "date": "2026-12-02",
@@ -24,6 +24,20 @@
      ],
      "key": true,
      "topic": "freehold-claims-portal"
+    },
+    {
+     "project": "Freehold",
+     "title": "Freehold now supports passkeys for signing in",
+     "text": "Freehold accounts can now be accessed with passkeys, which the team describes as a simpler and more secure way to sign in. New features, improvements and releases are listed in the Freehold Changelog.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "freehold_wallet",
+       "id": "2128194988676919629",
+       "ts": "2026-12-02T18:29:59Z"
+      }
+     ],
+     "topic": "freehold-passkeys"
     }
    ]
   },
