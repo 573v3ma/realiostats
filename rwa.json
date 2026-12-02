@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-01T05:28:21Z",
+ "updated": "2026-12-02T05:29:03Z",
  "days": [
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "tag": "REGULATION",
+     "title": "SEC plans custody rules covering issuance, trading and ledger recordkeeping for tokenized securities",
+     "why": "Freehold issues tokenized assets under US securities rules, so custody and recordkeeping requirements for tokenized securities would shape how its Tokenization Studio has to hold and record investor positions.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/regulation/66494",
+      "published": "2026-12-02T00:54:45Z"
+     },
+     "score": 3,
+     "topic": "sec-tokenized-custody-rules"
+    },
+    {
+     "tag": "MARKET",
+     "title": "Tokenized stocks post their largest weekly drop this year, falling to $3.37 billion",
+     "why": "Tokenized asset demand is tracking the stock market selloff, a harder backdrop for Freehold as it tries to bring issuers and buyers to tokenized property.",
+     "source": {
+      "outlet": "The Block",
+      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
+      "published": "2026-12-01T16:54:44Z"
+     },
+     "score": 2,
+     "topic": "tokenized-stocks-weekly-drop"
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "items": []
