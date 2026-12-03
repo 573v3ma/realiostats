@@ -1,9 +1,29 @@
 {
- "updated": "2026-12-03T17:29:18Z",
+ "updated": "2026-12-03T23:28:06Z",
  "days": [
   {
    "date": "2026-12-03",
-   "items": []
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Accounts tied to an email you can no longer access cannot be recovered",
+     "text": "Derek says a Realio or Freehold account linked to an email address the holder no longer controls is unrecoverable, which also blocks the claim verification code sent to that address. He also confirmed that verification emails from Sumsub, the KYC provider, are genuine.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7332,
+       "ts": "2026-12-03T17:57:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7340,
+       "ts": "2026-12-03T19:15:00Z"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-02",
