@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-02T23:29:11Z",
+ "updated": "2026-12-03T05:29:19Z",
  "days": [
+  {
+   "date": "2026-12-03",
+   "items": []
+  },
   {
    "date": "2026-12-02",
    "items": [
@@ -918,52 +922,6 @@
        "chat": "Realio Network Official",
        "msg": 65441,
        "ts": "2026-11-03T16:35:00Z"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-03",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Derek says the Freehold claims portal is almost ready, expected within a week or two",
-     "text": "Derek Boirun told the Freehold Official group that the claims portal is almost ready and should be available in the next week or two.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 6894,
-       "ts": "2026-11-02T14:58:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-claims-portal"
-    },
-    {
-     "project": "Freehold",
-     "title": "Freehold explains how to bridge RIO and DSTRX between networks in the wallet",
-     "text": "Freehold posted a short guide: open the wallet, tap Bridge, choose the token and the networks, then check the amount and fees and confirm. More tokens and networks will follow in phases.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2117310226835894400",
-       "ts": "2026-11-02T17:37:50Z"
-      }
-     ]
-    },
-    {
-     "project": "Realio",
-     "title": "Derek reminds holders that Freehold is now the team's primary project",
-     "text": "Derek reminded the Official group that Freehold is now the team's primary project and asked members to join the Freehold Telegram group.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65412,
-       "ts": "2026-11-02T19:35:00Z"
       }
      ]
     }
