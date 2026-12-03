@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-02T05:29:03Z",
+ "updated": "2026-12-03T05:29:31Z",
  "days": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "tag": "CHAIN",
+     "title": "BNB Chain overtakes Ethereum as the largest network for tokenized US Treasuries",
+     "why": "RIO has a token on BNB Chain, so institutional RWA money settling there puts Realio and Freehold next to the fastest-growing pool of tokenized assets.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/investing/66485",
+      "published": "2026-12-02T00:39:09Z"
+     },
+     "score": 1,
+     "topic": "bnb-tokenized-treasuries"
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "items": [
