@@ -1,9 +1,22 @@
 {
- "updated": "2026-12-04T17:28:26Z",
+ "updated": "2026-12-04T23:28:28Z",
  "days": [
   {
    "date": "2026-12-04",
    "items": [
+    {
+     "project": "Freehold",
+     "title": "Ferrari Pista token supply is fixed at issuance",
+     "text": "Freehold says the Pista is a single car that will not be expanded or rebuilt, so its token supply will never grow. Every share that will ever exist is created when the token is issued.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "freehold_wallet",
+       "id": "2128884791034413152",
+       "ts": "2026-12-04T16:11:01Z"
+      }
+     ]
+    },
     {
      "project": "Freehold",
      "title": "No timeline yet for the claims review",
