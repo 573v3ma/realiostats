@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-04T11:27:33Z",
+ "updated": "2026-12-04T17:28:26Z",
  "days": [
   {
    "date": "2026-12-04",
-   "items": []
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "No timeline yet for the claims review",
+     "text": "Asked how long the review of submitted claims will take, Derek says some claims will take longer than others. No estimate was given for the review or for the stage that follows it.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7347,
+       "ts": "2026-12-04T15:19:00Z"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-03",
