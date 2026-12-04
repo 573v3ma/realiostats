@@ -1,9 +1,30 @@
 {
- "updated": "2026-12-04T23:28:28Z",
+ "updated": "2026-12-04T23:28:40Z",
  "days": [
   {
    "date": "2026-12-04",
    "items": [
+    {
+     "project": "Realio",
+     "title": "Derek sets the recovery order: staking wallets, stolen RIO, then Algorand and Stellar",
+     "text": "A mainnet update proposal comes first, then stakers regain staking wallets from v1 accounts. Next: validating stolen RIO claims and recovery from frozen coins, then bridging for Algorand and Stellar holders. Coins bought there after the hack are not recoverable. Full KYC is needed for the recovery dashboard.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7349,
+       "ts": "2026-12-04T17:58:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7350,
+       "ts": "2026-12-04T17:59:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "algorand-stellar-holders"
+    },
     {
      "project": "Freehold",
      "title": "Ferrari Pista token supply is fixed at issuance",
