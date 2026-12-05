@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T23:28:40Z",
+ "updated": "2026-12-05T05:29:13Z",
  "days": [
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Derek says the crypto downturn is a factor for upcoming RWA project raises",
+     "text": "Asked whether market conditions affect RWA project launches, Derek says the team keeps pushing the tech and business side forward, but the projects are fundraises and a largely crypto audience is not deploying capital right now, so timing is a factor.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66910,
+       "ts": "2026-12-04T23:43:00Z"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "items": [
@@ -976,10 +994,6 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-05",
-   "items": []
   }
  ]
 }
