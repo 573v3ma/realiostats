@@ -1,20 +1,20 @@
 {
  "latest": {
-  "as_of": "2026-12-04T05:29:05Z",
+  "as_of": "2026-12-05T05:29:25Z",
   "source": "RWA.xyz",
   "source_url": "https://app.rwa.xyz/",
-  "distributed_usd": 41670000000,
-  "distributed_30d_pct": -2.46,
-  "real_estate_usd": 233670000,
+  "distributed_usd": 41370000000,
+  "distributed_30d_pct": -2.32,
+  "real_estate_usd": 233680000,
   "real_estate_30d_pct": 9.04,
   "rio_chains": {
-   "base": 761900000,
-   "bnb": 6500000000,
-   "ethereum": 14300000000,
-   "solana": 5200000000,
+   "base": 751800000,
+   "bnb": 6400000000,
+   "ethereum": 14400000000,
+   "solana": 5100000000,
    "stellar": 5000000000
   },
-  "rio_chains_usd": 31761900000
+  "rio_chains_usd": 31651800000
  },
  "history": [
   {
@@ -142,6 +142,12 @@
    "distributed_usd": 41670000000,
    "real_estate_usd": 233670000,
    "rio_chains_usd": 31761900000
+  },
+  {
+   "date": "2026-12-05",
+   "distributed_usd": 41370000000,
+   "real_estate_usd": 233680000,
+   "rio_chains_usd": 31651800000
   }
  ]
 }
