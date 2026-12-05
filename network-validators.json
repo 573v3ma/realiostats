@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-04T06:40:37Z",
- "height": 20866236,
+ "as_of": "2026-12-05T14:58:33Z",
+ "height": 20886800,
  "source": "cosmos/staking/v1beta1/validators (BOND_STATUS_BONDED)",
- "bonded_weight": 132443635.53,
+ "bonded_weight": 132473676.21,
  "validators": [
   {
    "moniker": "Teshy - DSTRX",
@@ -12,19 +12,19 @@
   },
   {
    "moniker": "Teshy RIO",
-   "weight": 7930555.96,
+   "weight": 7930834.3,
    "commission": 0.05,
    "jailed": false
   },
   {
    "moniker": "min fee \ud83d\udd25STAVR\ud83d\udd25 REStake ON\u2705",
-   "weight": 7728968.85,
+   "weight": 7728969.16,
    "commission": 0.05,
    "jailed": false
   },
   {
    "moniker": "Realio Italy \ud83c\uddee\ud83c\uddf9 \ud83c\udf0f",
-   "weight": 7384875.62,
+   "weight": 7384876.71,
    "commission": 0.05,
    "jailed": false
   },
@@ -48,7 +48,7 @@
   },
   {
    "moniker": "Reallionaires Club | RIO",
-   "weight": 7058355.26,
+   "weight": 7069558.26,
    "commission": 0.05,
    "jailed": false
   },
@@ -78,7 +78,7 @@
   },
   {
    "moniker": "Kynraze | DSTRX",
-   "weight": 3861770.35,
+   "weight": 3879856.3,
    "commission": 0.05,
    "jailed": false
   },
@@ -120,7 +120,7 @@
   },
   {
    "moniker": "Decentrio",
-   "weight": 3185365.23,
+   "weight": 3185375.23,
    "commission": 0.05,
    "jailed": false
   },
@@ -144,7 +144,7 @@
   },
   {
    "moniker": "Blockval",
-   "weight": 2646566.72,
+   "weight": 2646603.72,
    "commission": 0.05,
    "jailed": false
   },
@@ -198,7 +198,7 @@
   },
   {
    "moniker": "breskulpeak.com",
-   "weight": 617277.16,
+   "weight": 617777.16,
    "commission": 0.05,
    "jailed": false
   },
@@ -210,7 +210,7 @@
   },
   {
    "moniker": "ITRocket",
-   "weight": 554971.42,
+   "weight": 554896.42,
    "commission": 0.1,
    "jailed": false
   },
