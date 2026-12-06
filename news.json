@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:27:35Z",
+ "updated": "2026-12-06T23:27:36Z",
  "days": [
   {
    "date": "2026-12-06",
@@ -18,6 +18,19 @@
      ],
      "key": true,
      "topic": "freehold-collection"
+    },
+    {
+     "project": "Realio",
+     "title": "Derek says Cevidica is Realio's institutional partner",
+     "text": "Asked about the Cevidica partnership, Derek says Cevidica is Realio's partner on the institutional side and is involved in current efforts around the SEC's Innovation Exemption, among other things.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66960,
+       "ts": "2026-12-06T21:01:00Z"
+      }
+     ]
     }
    ]
   },
