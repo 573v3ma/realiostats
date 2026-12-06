@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:29:06Z",
+ "updated": "2026-12-06T05:29:20Z",
  "days": [
   {
    "date": "2026-12-06",
@@ -15,6 +15,18 @@
      },
      "score": 2,
      "topic": "six-rwa-white-paper"
+    },
+    {
+     "tag": "REGULATION",
+     "title": "SEC chair calls the Innovation Exemption a first step toward formal tokenization rules",
+     "why": "Freehold issues tokenized assets under US securities law, so permanent SEC rules for tokenized securities would set the long-term ground its Tokenization Studio has to operate on.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/regulation/69163",
+      "published": "2026-12-05T08:18:34Z"
+     },
+     "score": 2,
+     "topic": "sec-tokenized-securities-rulemaking"
     },
     {
      "tag": "REAL ESTATE",
