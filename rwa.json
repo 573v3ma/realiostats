@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-05T05:29:25Z",
+ "updated": "2026-12-06T05:29:06Z",
  "days": [
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "tag": "MARKET",
+     "title": "SIX white paper puts tokenized real-world assets at $46.2 billion across 36 blockchains",
+     "why": "SIX says issuance is no longer the main obstacle and liquidity and settlement are, which is the part Freehold still has to prove beyond its Tokenization Studio.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/business/69592",
+      "published": "2026-12-06T02:25:28Z"
+     },
+     "score": 2,
+     "topic": "six-rwa-white-paper"
+    },
+    {
+     "tag": "REAL ESTATE",
+     "title": "MetaProp backs USHP, a token tracking US home prices backed by single-family rentals",
+     "why": "USHP targets overseas investors who want tokenized exposure to US housing, the same buyers Freehold courts for its tokenized property offerings.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/business/68513",
+      "published": "2026-12-04T13:08:22Z"
+     },
+     "score": 3,
+     "topic": "ushp-home-price-token"
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "items": []
