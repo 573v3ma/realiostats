@@ -1,9 +1,25 @@
 {
- "updated": "2026-12-06T11:27:53Z",
+ "updated": "2026-12-06T17:27:35Z",
  "days": [
   {
    "date": "2026-12-06",
-   "items": []
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Derek says the Pista token sale is ready to roll",
+     "text": "Derek says the Pista token sale is ready to go. It was held back while the team put claims first, because launching a fundraise before claims were up did not feel right.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66950,
+       "ts": "2026-12-06T16:51:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "freehold-collection"
+    }
+   ]
   },
   {
    "date": "2026-12-05",
