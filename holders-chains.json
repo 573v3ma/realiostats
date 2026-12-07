@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "source": "Read from public keyless endpoints: Algorand indexer asset balances, Stellar Horizon accounts by asset, Solana getProgramAccounts on the Token-2022 mint aggregated by owner, and Base ERC-20 Transfer logs netted per address and reconciled against on-chain total supply.",
   "notes": {
     "counting": "total counts addresses with a balance above zero, the same definition used for every other chain.",
@@ -10,32 +10,32 @@
   },
   "chains": {
     "algorand": {
-      "total": 4325,
-      "gte_100": 1355,
+      "total": 4326,
+      "gte_100": 1353,
       "gte_1k": 767,
-      "gte_10k": 151,
+      "gte_10k": 150,
       "gte_100k": 10,
-      "opted_in": 27851
+      "opted_in": 27854
     },
     "stellar": {
       "total": 3105,
-      "gte_100": 1056,
-      "gte_1k": 479,
-      "gte_10k": 212,
-      "gte_100k": 90,
-      "trustlines": 14927
+      "gte_100": 1055,
+      "gte_1k": 478,
+      "gte_10k": 211,
+      "gte_100k": 84,
+      "trustlines": 14923
     },
     "solana": {
       "total": 985,
-      "gte_100": 397,
+      "gte_100": 398,
       "gte_1k": 154,
       "gte_10k": 31,
       "gte_100k": 0,
-      "token_accounts": 2311
+      "token_accounts": 2310
     },
     "base": {
-      "total": 356,
-      "gte_100": 104,
+      "total": 355,
+      "gte_100": 103,
       "gte_1k": 54,
       "gte_10k": 9,
       "gte_100k": 1,
@@ -223,9 +223,25 @@
           "gte_1k": 54,
           "gte_10k": 9,
           "gte_100k": 1
+        },
+        {
+          "month": "2027-08",
+          "total": 356,
+          "gte_100": 103,
+          "gte_1k": 54,
+          "gte_10k": 9,
+          "gte_100k": 1
+        },
+        {
+          "month": "2027-09",
+          "total": 355,
+          "gte_100": 103,
+          "gte_1k": 54,
+          "gte_10k": 9,
+          "gte_100k": 1
         }
       ],
-      "transfers": 6747,
+      "transfers": 6774,
       "supply_delta_pct": 0.0
     }
   }
