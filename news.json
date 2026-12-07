@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-06T23:27:36Z",
+ "updated": "2026-12-07T05:28:04Z",
  "days": [
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Derek says lost self-custody credentials cannot be recovered by the team",
+     "text": "Asked about recovering a lost wallet, Derek says the team cannot restore access when users lose their own credentials and ownership cannot be fully verified, comparing it to lost Bitcoin keys. He adds that KYC'd accounts should be recoverable to a certain extent.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7355,
+       "ts": "2026-12-07T00:40:00Z"
+      }
+     ]
+    },
+    {
+     "project": "Freehold",
+     "title": "Derek calls Freehold the team's primary app",
+     "text": "Derek reminded holders in the Realio Network Official group to join the Freehold channel, describing Freehold as the team's primary app.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 66988,
+       "ts": "2026-12-07T00:41:00Z"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "items": [
@@ -981,24 +1012,6 @@
        "chat": "Freehold Official",
        "msg": 7038,
        "ts": "2026-11-08T01:50:00Z"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-07",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Freehold says issuers can start on the platform for free",
-     "text": "Freehold says issuers can create an issuer wallet, define their token and set its rules at no cost, then see how the offering works before taking it to investors.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2118772705885344076",
-       "ts": "2026-11-06T18:29:12Z"
       }
      ]
     }
