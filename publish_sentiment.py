@@ -33,7 +33,7 @@ REPO = "573v3ma/realiostats"
 SOURCES = ("tg", "x")
 KEYS = ("bull", "bear", "neutral")
 MAX_COUNT, KEEP_DAYS = 2000, 180
-METHOD = 1  # bump if the counting rules change, so old and new are never mixed silently
+METHOD = 2  # bump if the counting rules change, so old and new are never mixed silently
 
 
 def check_day(d):

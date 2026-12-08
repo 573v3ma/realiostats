@@ -88,10 +88,16 @@
   function readLine(s, chg){
     if(chg == null) return "";
     const up = chg >= 3, down = chg <= -3, warm = s >= 60, cold = s < 40;
-    if(down && !cold) return "Mood is holding up while the price has fallen.";
-    if(up && !warm) return "The price has risen but the community is not convinced yet.";
-    if(up && warm) return "Mood and price are both pointing up.";
-    if(down && cold) return "Mood and price are both pointing down.";
+    if(down){
+      if(warm) return "Mood is holding up while the price has fallen.";
+      if(cold) return "Mood and price are both pointing down.";
+      return "The price has fallen and the community is split.";
+    }
+    if(up){
+      if(warm) return "Mood and price are both pointing up.";
+      if(cold) return "The price has risen but the community is not convinced yet.";
+      return "The price has risen; the community is split.";
+    }
     return "Price has barely moved; mood is the thing to watch.";
   }
 
