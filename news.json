@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-07T23:28:21Z",
+ "updated": "2026-12-08T05:29:39Z",
  "days": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Derek says the Pista sale is a fundraise for a car and a new token model",
+     "text": "Asked whether claims progress means something will soon be tokenized on Freehold, Derek says the Pista sale is a fundraise for a car and a new token model rather than a proof exercise, and that the team still has work to do on claims.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67015,
+       "ts": "2026-12-07T23:40:00Z"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "items": [
@@ -948,72 +966,6 @@
      ],
      "key": true,
      "topic": "algorand-stellar-holders"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-08",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Ferrari 488 Pista named as the first tokenized collector car on Freehold",
-     "text": "Derek revealed the launch vehicle for Freehold's tokenized collector car offering: a Ferrari 488 Pista with less than 400 miles from new. He says the launch is coming soon, with more details to follow shortly.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "derekboirun",
-       "id": "2119218310596399279",
-       "ts": "2026-11-07T23:59:53Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 6998,
-       "ts": "2026-11-07T20:06:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-collection"
-    },
-    {
-     "project": "Freehold",
-     "title": "Derek explains how Freehold car tokens will work",
-     "text": "Each car gets a fixed token supply set at issuance, with unsold tokens and sale proceeds placed in a liquidity pool. A third-party custodian stores the car, and holders later vote on whether to sell it at auction, with proceeds shared pro rata.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7004,
-       "ts": "2026-11-07T21:29:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7009,
-       "ts": "2026-11-07T21:41:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-car-token-structure"
-    },
-    {
-     "project": "Freehold",
-     "title": "Car tokens to trade via Swap in Freehold, with RIO pairs on the native chain",
-     "text": "Derek says holders will be able to buy car tokens from other holders through Swap in Freehold, and that on the native chain every market has a RIO pair by default. Lending markets using car tokens as collateral are planned as liquidity develops.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7014,
-       "ts": "2026-11-07T21:48:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7038,
-       "ts": "2026-11-08T01:50:00Z"
-      }
-     ]
     }
    ]
   }
