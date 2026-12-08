@@ -1,70 +1,174 @@
 {
- "as_of": "2026-12-07T18:00:49Z",
+ "as_of": "2026-12-08T17:30:19Z",
  "threshold_rio": 100000,
  "window_days": 30,
- "window_start": "2026-11-07T18:00:49Z",
+ "window_start": "2026-11-08T17:30:19Z",
  "source": "Public keyless endpoints, see fetch_large_transfers.py. Labels from holders.json and known bridge, module and treasury addresses.",
  "chains": {
   "bnb": {
-   "cursor": 137999174,
+   "cursor": 138187007,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1794074449,
-   "updated": "2026-12-07T18:00:49Z",
-   "seconds": 2.6
+   "coverage_from": 1794159019,
+   "updated": "2026-12-08T17:30:19Z",
+   "seconds": 8.9
   },
   "eth": {
-   "cursor": 26579995,
+   "cursor": 26586971,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1794074449,
-   "updated": "2026-12-07T18:00:49Z",
-   "seconds": 0.9
+   "coverage_from": 1794159019,
+   "updated": "2026-12-08T17:30:19Z",
+   "seconds": 4.7
   },
   "base": {
-   "cursor": 67380460,
+   "cursor": 67803362,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1794074449,
-   "updated": "2026-12-07T18:00:49Z",
-   "seconds": 0.6
+   "coverage_from": 1794159019,
+   "updated": "2026-12-08T17:30:19Z",
+   "seconds": 3.5
   },
   "solana": {
-   "cursor": "SCrLsEeMcHtQT2uw3HPrv4PKZrW7VdqbZLrNhLrUJHaj6PHeBrFCN2jdxUS5Ej2bKRK4K6ernfuSeV2NxHfD1Vn",
+   "cursor": "2wVvSyUvwB21szRzk9zVtHhxEaAuBULfnBx5hS8TTiJ1K4JpihZLhrvtcgJHp2anHjppu5DvDc76Eqyz9FHG69Mc",
    "source": "https://api.mainnet-beta.solana.com",
    "status": "ok",
-   "coverage_from": 1794074449,
-   "updated": "2026-12-07T18:00:49Z",
-   "seconds": 4.1
+   "coverage_from": 1794159019,
+   "updated": "2026-12-08T17:30:19Z",
+   "seconds": 6.7
   },
   "algorand": {
-   "cursor": 67667760,
+   "cursor": 67697517,
    "source": "https://mainnet-idx.algonode.cloud",
    "status": "ok",
-   "coverage_from": 1794074449,
-   "updated": "2026-12-07T18:00:49Z",
-   "seconds": 0.1
+   "coverage_from": 1794159019,
+   "updated": "2026-12-08T17:30:19Z",
+   "seconds": 0.2
   },
   "stellar": {
-   "cursor": 65875653,
+   "cursor": 65891962,
    "source": "https://rpc.lightsail.network",
    "status": "ok",
-   "coverage_from": 1794074449,
-   "updated": "2026-12-07T18:00:49Z",
-   "seconds": 0.6
+   "coverage_from": 1794159019,
+   "updated": "2026-12-08T17:30:19Z",
+   "seconds": 0.9
   },
   "native": {
-   "cursor": 20919296,
+   "cursor": 20934253,
    "source": "https://rpc.realio.network",
    "block_time_s": 5.656,
-   "exact_time_from_height": 20819296,
+   "exact_time_from_height": 20834253,
    "status": "ok",
-   "coverage_from": 1794074449,
-   "updated": "2026-12-07T18:00:49Z",
-   "seconds": 4.9
+   "coverage_from": 1794159019,
+   "updated": "2026-12-08T17:30:19Z",
+   "seconds": 1.2
   }
  },
  "transfers": [
+  {
+   "id": "bnb:0xc532e4367cd7cc7655ad0d87a2e49945be4ab43470863400f78bb1fbaaaa0995:132",
+   "chain": "bnb",
+   "ts": 1796749698,
+   "amount": 150840.5,
+   "from": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+   "to": "0x7bc48b7462500fa15de86e715c0296bd5c92bc47",
+   "tx": "0xc532e4367cd7cc7655ad0d87a2e49945be4ab43470863400f78bb1fbaaaa0995",
+   "block": 138184042,
+   "kind": "withdrawal",
+   "from_label": "KuCoin",
+   "to_label": null
+  },
+  {
+   "id": "bnb:0x7ea44a75615a1fcfc50f573c2f7ecc0c8f49c6a7102bb3311e0fd063f396af60:112",
+   "chain": "bnb",
+   "ts": 1796748607,
+   "amount": 250000.0,
+   "from": "0xc1fd8f796ec20200297d1c78776e5cacdb5122f9",
+   "to": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+   "tx": "0x7ea44a75615a1fcfc50f573c2f7ecc0c8f49c6a7102bb3311e0fd063f396af60",
+   "block": 138181619,
+   "kind": "deposit",
+   "from_label": null,
+   "to_label": "KuCoin"
+  },
+  {
+   "id": "bnb:0xd073a5180b1928fc358c74b0800fb290f74436b618f0899c4c2a5ab20a24783e:1045",
+   "chain": "bnb",
+   "ts": 1796748395,
+   "amount": 250000.0,
+   "from": "0x3d0df28704ec166e9882093a8242911a5d043396",
+   "to": "0xc1fd8f796ec20200297d1c78776e5cacdb5122f9",
+   "tx": "0xd073a5180b1928fc358c74b0800fb290f74436b618f0899c4c2a5ab20a24783e",
+   "block": 138181147,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
+  {
+   "id": "bnb:0xd374a97ceee437563fccb7c28f20bafe0988dc43d221a5abb42091ac7324510a:344",
+   "chain": "bnb",
+   "ts": 1796688144,
+   "amount": 110278.0,
+   "from": "0x4f552095d8d57468d7c0bf68f40ed0b0eddbca2f",
+   "to": "0xf46eaa0c84f916b45295c999da8fd99c3dd6012e",
+   "tx": "0xd374a97ceee437563fccb7c28f20bafe0988dc43d221a5abb42091ac7324510a",
+   "block": 138047347,
+   "kind": "dex",
+   "from_label": null,
+   "to_label": "DEX pool"
+  },
+  {
+   "id": "bnb:0x67eeb7398ae0e411caea4cf31dc995a13312e05bcee4fd48c3b21ac32e9ce0aa:201",
+   "chain": "bnb",
+   "ts": 1796688126,
+   "amount": 110625.82,
+   "from": "0xf46eaa0c84f916b45295c999da8fd99c3dd6012e",
+   "to": "0x46a15b0b27311cedf172ab29e4f4766fbe7f4364",
+   "tx": "0x67eeb7398ae0e411caea4cf31dc995a13312e05bcee4fd48c3b21ac32e9ce0aa",
+   "block": 138047307,
+   "kind": "dex",
+   "from_label": "DEX pool",
+   "to_label": null
+  },
+  {
+   "id": "bnb:0x67eeb7398ae0e411caea4cf31dc995a13312e05bcee4fd48c3b21ac32e9ce0aa:206",
+   "chain": "bnb",
+   "ts": 1796688126,
+   "amount": 110625.82,
+   "from": "0x46a15b0b27311cedf172ab29e4f4766fbe7f4364",
+   "to": "0x4f552095d8d57468d7c0bf68f40ed0b0eddbca2f",
+   "tx": "0x67eeb7398ae0e411caea4cf31dc995a13312e05bcee4fd48c3b21ac32e9ce0aa",
+   "block": 138047307,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
+  {
+   "id": "bnb:0x13f241d0e1b542be40fcd54faeefe69f05e3a6e533243e9355ae8e7c1ac22d95:312",
+   "chain": "bnb",
+   "ts": 1796687407,
+   "amount": 250000.0,
+   "from": "0xc1fd8f796ec20200297d1c78776e5cacdb5122f9",
+   "to": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+   "tx": "0x13f241d0e1b542be40fcd54faeefe69f05e3a6e533243e9355ae8e7c1ac22d95",
+   "block": 138045710,
+   "kind": "deposit",
+   "from_label": null,
+   "to_label": "KuCoin"
+  },
+  {
+   "id": "bnb:0x76a52d7bd1b4ac9a42b70381809ea125cf2136edba424003e45bbe8e5b3bbc3c:426",
+   "chain": "bnb",
+   "ts": 1796687139,
+   "amount": 250000.0,
+   "from": "0x3d0df28704ec166e9882093a8242911a5d043396",
+   "to": "0xc1fd8f796ec20200297d1c78776e5cacdb5122f9",
+   "tx": "0x76a52d7bd1b4ac9a42b70381809ea125cf2136edba424003e45bbe8e5b3bbc3c",
+   "block": 138045114,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
   {
    "id": "bnb:0x75af754a653834eb900ca705853a385f643a342220212fea5551cf43b8c7c3e9:149",
    "chain": "bnb",
@@ -3280,19 +3384,6 @@
    "to": "0x676fa447ae6bd63cbc00260403326cfae59c2cf2",
    "tx": "0x131fd5aa8a110a665ee31057e18b4c1c77d99dd3c1cb63de9cce8a42d512a3e7",
    "block": 132503882,
-   "kind": "wallet",
-   "from_label": null,
-   "to_label": null
-  },
-  {
-   "id": "bnb:0xa3bed5880ca725788fbd68bf5c767d9227c07f23863f9a1a746432b8acd6ff84:108",
-   "chain": "bnb",
-   "ts": 1794150957,
-   "amount": 175000.0,
-   "from": "0x2407b9b56f52e3f5aefc4ab69bd7b269702e6905",
-   "to": "0x9e528d7902af0daa425cf215365b46bb5d6f803d",
-   "tx": "0xa3bed5880ca725788fbd68bf5c767d9227c07f23863f9a1a746432b8acd6ff84",
-   "block": 132414937,
    "kind": "wallet",
    "from_label": null,
    "to_label": null

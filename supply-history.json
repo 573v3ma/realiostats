@@ -12809,5 +12809,115 @@
       "fallback_used:native:https://rest.cosmos.directory/realio",
       "compromised_balance:46,081,865"
     ]
+  },
+  {
+    "ts": "2026-12-08T17:29:34Z",
+    "chains": {
+      "realio_native": {
+        "total": 90892461.1146,
+        "bridge_escrow": 0.0,
+        "compromised": 5732040.9057,
+        "compromised_detail": {
+          "realio1uzkdrfnjv53rt0cf4ltszffpd7mvkpd2cv794j": 5732040.9057
+        },
+        "compromised_excluded": 0.0,
+        "compromised_in_float": 5732040.9057,
+        "circulating": 90892461.1146,
+        "staked": 71392611.1209,
+        "height": 20934237,
+        "block_time_utc": "2026-12-08T17:29:23.394098914Z",
+        "block_age_s": 9.5,
+        "chain_live": true,
+        "_source": "https://rest.cosmos.directory/realio"
+      },
+      "bnb": {
+        "total_supply": 151083888.3885,
+        "_source": "https://bsc-rpc.publicnode.com",
+        "circulating": 151083888.3885
+      },
+      "ethereum": {
+        "total_supply": 123298041.7522,
+        "base_bridge_lock": 2131053.5361,
+        "_source": "https://ethereum-rpc.publicnode.com",
+        "circulating": 123298041.7522
+      },
+      "algorand": {
+        "total_supply": 100000000.0,
+        "reserve": 94239.5135,
+        "bridge_wallet": 0.4468,
+        "mexc_custody": 0.4468,
+        "mexc_hot_wallet": 0.0009,
+        "mexc_total": 0.4477,
+        "reissue_return_wallet": 50292276.0,
+        "retired_live": 50292276.4477,
+        "retired_reissued": 50292275.45,
+        "compromised": 40349824.4045,
+        "compromised_detail": {
+          "RCES4II33PXVDX4ISQ3TWUZN5DP7JM6ZTDBJLARYQH53O4OLN5QTNYUJ6A": 40349824.4045
+        },
+        "compromised_excluded": 43850860.26,
+        "compromised_in_float": 1646124.74,
+        "circulating": 5762624.7765,
+        "_source": "https://mainnet-api.algonode.cloud"
+      },
+      "stellar": {
+        "total_supply": 74999613.1468,
+        "treasury": 0.0,
+        "compromised": 0.0,
+        "compromised_detail": {
+          "GBDMMICWFVSSU5YIKIVWG6EP3U65R2GIF7BICN3JIBES5NVGFZFLWXKZ": 0.0
+        },
+        "compromised_excluded": 69869351.74,
+        "compromised_in_float": 476685.0,
+        "circulating": 5130261.4068,
+        "_source": "https://horizon.stellar.org"
+      },
+      "solana": {
+        "total_supply": 1061126.2314,
+        "_source": "https://api.mainnet-beta.solana.com",
+        "circulating": 1061126.2314
+      },
+      "base": {
+        "total_supply": 2128993.3365,
+        "_source": "https://base-rpc.publicnode.com",
+        "circulating": 0
+      }
+    },
+    "tradable_total": 377228403.67,
+    "native_cap": 175000000,
+    "compromised_total": 46081865.31,
+    "compromised_in_float": 7854850.65,
+    "compromised_excluded": 113720212.0,
+    "price_usd": 0.02415658,
+    "price_source": "coingecko",
+    "market_cap_usd": 9112548.11,
+    "volume_24h_usd": 175380.9,
+    "volume_source": "coingecko",
+    "mint": {
+      "inflation_rate": 0.08,
+      "blocks_per_year": 6311520
+    },
+    "global_total_rio": 491042855.18,
+    "expected_annual_emission_rio": 5945284.25,
+    "expected_daily_emission_rio": 16288.45,
+    "expected_daily_emission_nominal_rio": 18434.53,
+    "block_time_s": 5.6549,
+    "emission_block_adjusted": true,
+    "bridge_caps": {
+      "evm_daily_mint_cap_bnb": 5000000.0,
+      "evm_daily_mint_cap_eth": 1000000.0,
+      "native_bridge_ratelimit": 1750000.0
+    },
+    "native_holders": {
+      "total": 4401,
+      "gte_100": 1040,
+      "gte_1k": 728,
+      "gte_10k": 378,
+      "gte_100k": 145
+    },
+    "flags": [
+      "fallback_used:native:https://rest.cosmos.directory/realio",
+      "compromised_balance:46,081,865"
+    ]
   }
 ]
