@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T05:29:51Z",
- "method": 1,
+ "updated": "2026-12-09T05:28:58Z",
+ "method": 2,
  "days": [
+  {
+   "date": "2026-12-08",
+   "tg": {
+    "bull": 2,
+    "bear": 9,
+    "neutral": 17
+   },
+   "x": {
+    "bull": 2,
+    "bear": 1,
+    "neutral": 2
+   }
+  },
   {
    "date": "2026-12-07",
    "tg": {
