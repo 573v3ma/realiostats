@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:28:54Z",
+ "updated": "2026-12-09T17:28:33Z",
  "days": [
   {
    "date": "2026-12-09",
@@ -18,6 +18,19 @@
      ],
      "key": true,
      "topic": "post-quantum-migration"
+    },
+    {
+     "project": "Freehold",
+     "title": "Freehold invites holders to join the waitlist for its collector car offering",
+     "text": "Freehold posted a new supercar teaser on X and pointed followers to a waitlist for its collector car offering. No opening date or terms were given.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "freehold_wallet",
+       "id": "2130705206945947727",
+       "ts": "2026-12-09T16:44:42Z"
+      }
+     ]
     }
    ]
   },
