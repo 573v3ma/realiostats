@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-08T23:28:38Z",
+ "updated": "2026-12-09T05:28:50Z",
  "days": [
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "project": "Realio",
+     "title": "Derek says Realio will migrate to post-quantum security very soon",
+     "text": "Derek told the Realio Network Official group that the network will be migrating to post-quantum cryptography very soon, describing it as a proactive step. No timeline or technical details were given.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67033,
+       "ts": "2026-12-09T00:57:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "post-quantum-migration"
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "items": [
@@ -927,45 +947,6 @@
        "ts": "2026-11-10T22:52:00Z"
       }
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-09",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Derek says any asset can be tokenized on Freehold, watches included",
-     "text": "Asked whether only some asset types qualify, Derek said everything can be tokenized. On X he told watch collectors they can also tokenize their watches on Freehold.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7052,
-       "ts": "2026-11-08T16:30:00Z"
-      },
-      {
-       "kind": "x",
-       "handle": "derekboirun",
-       "id": "2119546610204262441",
-       "ts": "2026-11-08T21:44:25Z"
-      }
-     ]
-    },
-    {
-     "project": "Realio",
-     "title": "Algorand and Stellar holders will be handled after the v1 app wallets",
-     "text": "Derek says the team will first resolve wallets from the v1 app and then turn to RIO held on Algorand and Stellar. No timeline was given.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65711,
-       "ts": "2026-11-08T22:03:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "algorand-stellar-holders"
     }
    ]
   }
