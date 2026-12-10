@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-09T05:29:05Z",
+ "updated": "2026-12-10T05:30:07Z",
  "days": [
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "tag": "CHAIN",
+     "title": "Binance and 3ERA sign a nonbinding MoU to explore RWA tokenization, possibly on BNB Chain",
+     "why": "RIO trades on BNB Chain, so Binance steering regulated RWA products to that chain would put more tokenization activity next to RIO and Freehold, though the memorandum creates no obligations yet.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/business/71922",
+      "published": "2026-12-10T04:39:58Z"
+     },
+     "score": 2
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "items": []
@@ -355,23 +371,6 @@
      },
      "score": 3,
      "topic": "securitize-river-one"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-10",
-   "items": [
-    {
-     "tag": "MARKET",
-     "title": "Morgan Stanley buys digital transfer agent Vinyl Equity as a tokenization building block",
-     "why": "Big banks are buying the shareholder registry layer to capture issuers at listing, the same issuer onboarding position Freehold's Tokenization Studio is trying to win.",
-     "source": {
-      "outlet": "Ledger Insights",
-      "url": "https://www.ledgerinsights.com/morgan-stanley-buys-transfer-agent-vinyl-equity-as-a-tokenization-building-block/",
-      "published": "2026-11-09T17:14:52Z"
-     },
-     "score": 1,
-     "topic": "morgan-stanley-vinyl"
     }
    ]
   }
