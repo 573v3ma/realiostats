@@ -1,9 +1,24 @@
 {
- "updated": "2026-12-10T11:27:55Z",
+ "updated": "2026-12-10T17:21:38Z",
  "days": [
   {
    "date": "2026-12-10",
-   "items": []
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Derek says a Base chain bridge exists but is not yet enabled in Freehold",
+     "text": "Asked whether Freehold could accept RIO on Base, Derek says Realio does have a Base chain bridge, but he believes it is not enabled in the Freehold app yet.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7370,
+       "ts": "2026-12-10T16:44:00Z"
+      }
+     ],
+     "topic": "base-bridge"
+    }
+   ]
   },
   {
    "date": "2026-12-09",
