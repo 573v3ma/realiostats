@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-09T23:28:48Z",
+ "updated": "2026-12-10T05:29:51Z",
  "days": [
+  {
+   "date": "2026-12-10",
+   "items": []
+  },
   {
    "date": "2026-12-09",
    "items": [
@@ -896,70 +900,6 @@
       }
      ],
      "topic": "rio-supply"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-10",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Derek says outside owners want to list supercars on Freehold, under strict standards",
-     "text": "Asked whether outside owners have approached Freehold to tokenize their supercars, Derek said yes, but that only the rarest and highest quality cars will be accepted.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7086,
-       "ts": "2026-11-09T16:34:00Z"
-      }
-     ],
-     "topic": "freehold-collection-outside-owners"
-    },
-    {
-     "project": "Realio",
-     "title": "Derek explains what happened to the stolen RIO",
-     "text": "Derek believes the hacker moved the stolen BSC and ETH RIO to one wallet and sold what it could on a DEX, as there was no liquidity on Algorand or Stellar. Hit exchange deposit addresses were frozen, and stablecoins received were reported to Circle and Tether.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65750,
-       "ts": "2026-11-09T19:42:00Z"
-      }
-     ],
-     "topic": "incident-recovery-stolen-rio"
-    },
-    {
-     "project": "Realio",
-     "title": "Derek points holders to DEXs, KuCoin and self custody as exchange worries grow",
-     "text": "Derek said DEXs are always the best option, Uniswap and KuCoin have adequate liquidity for typical traders, and more listings should follow Freehold adoption. He advised moving RIO between exchanges only via self custody, and said thin order books reflect a lack of buyers, not a reason to mint new coins.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65774,
-       "ts": "2026-11-09T21:18:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65853,
-       "ts": "2026-11-10T14:25:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65869,
-       "ts": "2026-11-10T15:29:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65924,
-       "ts": "2026-11-10T22:52:00Z"
-      }
-     ]
     }
    ]
   }
