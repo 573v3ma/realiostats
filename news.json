@@ -1,9 +1,24 @@
 {
- "updated": "2026-12-10T17:21:38Z",
+ "updated": "2026-12-10T23:30:03Z",
  "days": [
   {
    "date": "2026-12-10",
    "items": [
+    {
+     "project": "Realio",
+     "title": "Self-custody Algorand RIO holders will get a bridge to native RIO, no date yet",
+     "text": "Asked about RIO held on Algorand in a self-custody wallet with no platform account, Derek says a process will check when the wallet received the tokens and offer a bridge to native RIO if they were held before the incident. No date has been announced.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67081,
+       "ts": "2026-12-10T22:02:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "algorand-stellar-holders"
+    },
     {
      "project": "Freehold",
      "title": "Derek says a Base chain bridge exists but is not yet enabled in Freehold",
