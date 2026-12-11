@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-11T05:28:14Z",
+ "updated": "2026-12-11T05:28:23Z",
  "days": [
   {
    "date": "2026-12-11",
-   "items": []
+   "items": [
+    {
+     "tag": "MARKET",
+     "title": "Nasdaq plans a 23/7 venue for issuer sponsored tokenized stocks on Canton",
+     "why": "Nasdaq only lists tokens that are the issuer's actual shares, which sets the bar Freehold issuers will be judged against, while the venue starts on Canton rather than a chain RIO lives on.",
+     "source": {
+      "outlet": "Ledger Insights",
+      "url": "https://www.ledgerinsights.com/nasdaq-bny-kraken-team-up-for-23-7-tokenized-stock-ats/",
+      "published": "2026-12-10T18:39:43Z"
+     },
+     "score": 1
+    }
+   ]
   },
   {
    "date": "2026-12-10",
