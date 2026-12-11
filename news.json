@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:27:43Z",
+ "updated": "2026-12-11T23:27:16Z",
  "days": [
   {
    "date": "2026-12-11",
@@ -18,6 +18,19 @@
      ],
      "key": true,
      "topic": "staked-rio-frozen"
+    },
+    {
+     "project": "Realio",
+     "title": "Claims process will roll out in phases, some steps in the apps and some manual",
+     "text": "Eduardo says the team is taking a phased approach to the claims process: parts will be made available as they are ready, some through the apps and others through a more manual process.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67121,
+       "ts": "2026-12-11T18:40:00Z"
+      }
+     ]
     },
     {
      "project": "Freehold",
