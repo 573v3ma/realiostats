@@ -1,9 +1,38 @@
 {
- "updated": "2026-12-11T11:28:02Z",
+ "updated": "2026-12-11T17:27:43Z",
  "days": [
   {
    "date": "2026-12-11",
-   "items": []
+   "items": [
+    {
+     "project": "Realio",
+     "title": "Derek shares proposal 38, a mainnet upgrade adding a claim module",
+     "text": "Derek pointed holders to governance proposal 38. The upgrade adds a claim module meant to move delegations and funds from blacklisted addresses to new ones, and brings the chain's core software up to its latest security versions. Validators are voting on it now.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67111,
+       "ts": "2026-12-11T15:24:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "staked-rio-frozen"
+    },
+    {
+     "project": "Freehold",
+     "title": "Funds recovery Notify me error in Freehold is being fixed",
+     "text": "Eduardo says the error some users get when tapping Notify me in Freehold's funds recovery section is a small issue the team is fixing.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67110,
+       "ts": "2026-12-11T15:12:00Z"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-10",
