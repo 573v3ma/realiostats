@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-10T23:30:03Z",
+ "updated": "2026-12-11T05:28:03Z",
  "days": [
+  {
+   "date": "2026-12-11",
+   "items": []
+  },
   {
    "date": "2026-12-10",
    "items": [
@@ -822,114 +826,6 @@
      ],
      "key": true,
      "topic": "freehold-collection"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-11",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Derek sets out how tokenized collector car ownership will work on Freehold",
-     "text": "Derek says each car is bought outright by the sponsor, then sold as fractional tokens starting at the car's value, with unsold tokens kept by the sponsor. Title sits in a Montana trust, a third party stores the car, and token holders vote on any sale and receive all proceeds. The first car is the Ferrari Pista.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "derekboirun",
-       "id": "2120593547908858174",
-       "ts": "2026-11-11T19:04:35Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7112,
-       "ts": "2026-11-11T19:27:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7119,
-       "ts": "2026-11-11T21:42:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-car-token-structure"
-    },
-    {
-     "project": "Freehold",
-     "title": "Derek says stocks are coming to Freehold too",
-     "text": "Right after his collector car explainer, Derek told the Freehold group that stocks are coming to Freehold as well. He gave no date or further detail.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7114,
-       "ts": "2026-11-11T19:57:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-stocks"
-    },
-    {
-     "project": "Freehold",
-     "title": "Derek says Freehold should enable RST whitelisting again soon",
-     "text": "Derek told the official group that Freehold should enable whitelisting for RST again soon. He gave no date or further detail.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 66001,
-       "ts": "2026-11-11T14:13:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-rst-support"
-    },
-    {
-     "project": "Freehold",
-     "title": "Freehold Collection to appear in Hagerty magazine this week",
-     "text": "Freehold says the Freehold Collection appears this week in Hagerty magazine, which it describes as a place collectors actually read.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2120551705553023448",
-       "ts": "2026-11-11T16:18:19Z"
-      }
-     ]
-    },
-    {
-     "project": "Realio",
-     "title": "Derek declines to say what drives demand for RIO, calls it a plain proof of stake token",
-     "text": "Asked how the business connects to demand for RIO, Derek says holders must determine that for themselves and the team makes no speculative assertions about RIO. He describes it as the native token of a proof of stake network with no additional mechanisms coded in, and says the team keeps building on the network.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 66003,
-       "ts": "2026-11-11T14:27:00Z"
-      }
-     ]
-    },
-    {
-     "project": "Realio",
-     "title": "Derek says the website shows the native supply cap set in the network code",
-     "text": "Asked about differing RIO supply figures, Derek says the website shows the native cap written into the open source code, and that the team does not publish supply metrics because it does not market RIO. He adds that validators run the network, token holders vote, and Realio funds its developers.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65935,
-       "ts": "2026-11-11T00:04:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 65969,
-       "ts": "2026-11-11T01:45:00Z"
-      }
-     ],
-     "topic": "rio-supply"
     }
    ]
   }
