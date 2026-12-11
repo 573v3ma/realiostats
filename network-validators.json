@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-10T21:43:36Z",
- "height": 20967471,
+ "as_of": "2026-12-11T22:43:40Z",
+ "height": 20983366,
  "source": "cosmos/staking/v1beta1/validators (BOND_STATUS_BONDED)",
- "bonded_weight": 136656950.94,
+ "bonded_weight": 136492389.98,
  "validators": [
   {
    "moniker": "Rose Validators | $DSTRX",
-   "weight": 9674511.88,
+   "weight": 9695474.75,
    "commission": 0.05,
    "jailed": false
   },
@@ -18,19 +18,19 @@
   },
   {
    "moniker": "Teshy RIO",
-   "weight": 7941447.87,
+   "weight": 7841595.55,
    "commission": 0.05,
    "jailed": false
   },
   {
    "moniker": "min fee \ud83d\udd25STAVR\ud83d\udd25 REStake ON\u2705",
-   "weight": 7751280.53,
+   "weight": 7751286.74,
    "commission": 0.05,
    "jailed": false
   },
   {
    "moniker": "Realio Italy \ud83c\uddee\ud83c\uddf9 \ud83c\udf0f",
-   "weight": 7395648.91,
+   "weight": 7395759.19,
    "commission": 0.05,
    "jailed": false
   },
@@ -48,7 +48,7 @@
   },
   {
    "moniker": "Reallionaires Club | RIO",
-   "weight": 7071542.12,
+   "weight": 6996542.12,
    "commission": 0.05,
    "jailed": false
   },
@@ -66,7 +66,7 @@
   },
   {
    "moniker": "Realiostats.com \ud83d\uddfd REStake\u2705",
-   "weight": 4785686.82,
+   "weight": 4785687.98,
    "commission": 0.05,
    "jailed": false
   },
@@ -162,7 +162,7 @@
   },
   {
    "moniker": "hubprovider",
-   "weight": 883102.71,
+   "weight": 883127.91,
    "commission": 0.05,
    "jailed": false
   },
@@ -296,12 +296,6 @@
    "moniker": "Berito",
    "weight": 14179.32,
    "commission": 0.1,
-   "jailed": false
-  },
-  {
-   "moniker": "Astrosynx",
-   "weight": 10814.36,
-   "commission": 0.05,
    "jailed": false
   },
   {
