@@ -1,9 +1,91 @@
 {
- "updated": "2026-12-12T11:26:29Z",
+ "updated": "2026-12-12T17:27:21Z",
  "days": [
   {
    "date": "2026-12-12",
    "items": [
+    {
+     "project": "Realio",
+     "title": "Derek says moving all RIO to the native chain would need a supply cap increase",
+     "text": "Derek confirmed the native cap would have to rise to consolidate supply, but says actual supply would not grow. Ethereum and BNB Chain bridges would remain as IBC bridges, exchanges would need to support the new contracts, and RST staking weight may change. He stresses this is a discussion, not a decision.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67212,
+       "ts": "2026-12-12T14:59:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67144,
+       "ts": "2026-12-12T00:03:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67148,
+       "ts": "2026-12-12T00:29:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67220,
+       "ts": "2026-12-12T15:08:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67211,
+       "ts": "2026-12-12T14:53:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67214,
+       "ts": "2026-12-12T15:05:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67251,
+       "ts": "2026-12-12T16:33:00Z"
+      }
+     ],
+     "topic": "native-supply-consolidation"
+    },
+    {
+     "project": "Realio",
+     "title": "Derek floats a rebrand to Freehold Chain as part of any consolidation",
+     "text": "Derek suggested a consolidation could come with a rebrand to Freehold Chain, which he sees as a better brand for the wider market. He said the new ticker would not be HOLD, and that today's setup works fine but has attack vectors a single ledger would remove. Discussion only.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67217,
+       "ts": "2026-12-12T15:07:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67229,
+       "ts": "2026-12-12T15:18:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67215,
+       "ts": "2026-12-12T15:06:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67251,
+       "ts": "2026-12-12T16:33:00Z"
+      }
+     ],
+     "topic": "freehold-chain-rebrand"
+    },
     {
      "project": "Freehold",
      "title": "Derek says the collector car offering will not wait for any network changes",
@@ -22,32 +104,6 @@
        "ts": "2026-12-12T05:22:00Z"
       }
      ]
-    },
-    {
-     "project": "Realio",
-     "title": "Team has discussed moving all RIO supply to the native chain, ideas only for now",
-     "text": "Derek says the team has discussed making native RIO the master ledger: mint would be switched off on the current bridges, burn kept open, and new IBC style bridges added to Ethereum, BNB Chain and others. Existing tokens would not have to move. He says these are only ideas and would take a while.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 67144,
-       "ts": "2026-12-12T00:03:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 67148,
-       "ts": "2026-12-12T00:29:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 67159,
-       "ts": "2026-12-12T05:22:00Z"
-      }
-     ],
-     "topic": "native-supply-consolidation"
     }
    ]
   },
