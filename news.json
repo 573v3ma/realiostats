@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:27:21Z",
+ "updated": "2026-12-12T23:27:18Z",
  "days": [
   {
    "date": "2026-12-12",
@@ -57,7 +57,7 @@
     {
      "project": "Realio",
      "title": "Derek floats a rebrand to Freehold Chain as part of any consolidation",
-     "text": "Derek suggested a consolidation could come with a rebrand to Freehold Chain, which he sees as a better brand for the wider market. He said the new ticker would not be HOLD, and that today's setup works fine but has attack vectors a single ledger would remove. Discussion only.",
+     "text": "Derek suggested a consolidation could come with a rebrand to Freehold Chain, which he sees as asset-class agnostic rather than real estate only. The new ticker would not be HOLD. He said he loves the RIO ticker, but it clashes with Rio Tinto on X. Discussion only, nothing has been proposed.",
      "sources": [
       {
        "kind": "tg",
@@ -68,14 +68,26 @@
       {
        "kind": "tg",
        "chat": "Realio Network Official",
+       "msg": 67258,
+       "ts": "2026-12-12T17:03:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
        "msg": 67229,
        "ts": "2026-12-12T15:18:00Z"
       },
       {
        "kind": "tg",
        "chat": "Realio Network Official",
-       "msg": 67215,
-       "ts": "2026-12-12T15:06:00Z"
+       "msg": 67271,
+       "ts": "2026-12-12T19:42:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67274,
+       "ts": "2026-12-12T19:55:00Z"
       },
       {
        "kind": "tg",
