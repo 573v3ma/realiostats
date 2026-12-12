@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-11T23:27:16Z",
+ "updated": "2026-12-12T05:27:50Z",
  "days": [
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Derek says the collector car offering will not wait for any network changes",
+     "text": "Asked whether chain changes would come before the first Freehold project launches, Derek said the collector cars are ready to go and the network ideas will take a while.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67158,
+       "ts": "2026-12-12T05:21:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67159,
+       "ts": "2026-12-12T05:22:00Z"
+      }
+     ]
+    },
+    {
+     "project": "Realio",
+     "title": "Team has discussed moving all RIO supply to the native chain, ideas only for now",
+     "text": "Derek says the team has discussed making native RIO the master ledger: mint would be switched off on the current bridges, burn kept open, and new IBC style bridges added to Ethereum, BNB Chain and others. Existing tokens would not have to move. He says these are only ideas and would take a while.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67144,
+       "ts": "2026-12-12T00:03:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67148,
+       "ts": "2026-12-12T00:29:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67159,
+       "ts": "2026-12-12T05:22:00Z"
+      }
+     ],
+     "topic": "native-supply-consolidation"
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "items": [
@@ -824,50 +874,6 @@
        "ts": "2026-11-13T15:57:00Z"
       }
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-12",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Freehold Collection to open with a Ferrari 488 Pista as its first tokenized car",
-     "text": "Freehold says each collector car will be its own fractional offering, not a pooled fund, with its own offering materials. Freehold sources the car and arranges custody, tokens show up in Freehold Wallet, and early access requests are open.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2120963644888592510",
-       "ts": "2026-11-12T19:35:13Z"
-      },
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2120963654623564231",
-       "ts": "2026-11-12T19:35:15Z"
-      },
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2120963661250417079",
-       "ts": "2026-11-12T19:35:17Z"
-      },
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2120963668808478857",
-       "ts": "2026-11-12T19:35:18Z"
-      },
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2120963681777270920",
-       "ts": "2026-11-12T19:35:21Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-collection"
     }
    ]
   }
