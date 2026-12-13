@@ -1,9 +1,35 @@
 {
- "updated": "2026-12-13T17:27:25Z",
+ "updated": "2026-12-13T23:28:38Z",
  "days": [
   {
    "date": "2026-12-13",
    "items": [
+    {
+     "project": "Realio",
+     "title": "Derek rejects a proposal to drop the native chain and issue RIO only on Ethereum",
+     "text": "Responding to holders who suggested moving RIO to Ethereum alone, Derek said the token exists for the network, carries no profit share in the business and would have no purpose without it. He said the idea ignores most of the project behind the token.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67348,
+       "ts": "2026-12-13T21:30:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67352,
+       "ts": "2026-12-13T21:41:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67338,
+       "ts": "2026-12-13T19:20:00Z"
+      }
+     ],
+     "topic": "native-supply-consolidation"
+    },
     {
      "project": "Realio",
      "title": "Derek says single-chain consolidation would also make RIO MiCA compliant",
