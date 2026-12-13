@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-12T05:28:01Z",
+ "updated": "2026-12-13T05:28:23Z",
  "days": [
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "tag": "CHAIN",
+     "title": "BlackRock research puts Ethereum at 51% of tokenized real-world assets and BNB Chain at 16%",
+     "why": "Ethereum and BNB Chain are the chains Derek says would keep RIO bridges if supply is consolidated on the native chain, so RIO would stay linked to where BlackRock finds most tokenized assets.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/business/73832",
+      "published": "2026-12-12T13:19:06Z"
+     },
+     "score": 1,
+     "topic": "blackrock-chain-share"
+    }
+   ]
+  },
   {
    "date": "2026-12-12",
    "items": [
@@ -367,10 +384,6 @@
      "topic": "asian-star-bnb-real-estate"
     }
    ]
-  },
-  {
-   "date": "2026-11-13",
-   "items": []
   }
  ]
 }
