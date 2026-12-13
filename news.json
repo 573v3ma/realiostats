@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:26:53Z",
+ "updated": "2026-12-13T17:27:25Z",
  "days": [
   {
    "date": "2026-12-13",
@@ -7,7 +7,7 @@
     {
      "project": "Realio",
      "title": "Derek says single-chain consolidation would also make RIO MiCA compliant",
-     "text": "Asked about the EU market, Derek said consolidating RIO onto the native chain with decentralized bridges would also make it MiCA compliant. He earlier described the network changes as ideas under discussion that would take a while.",
+     "text": "Asked about the EU market, Derek said consolidating RIO onto the native chain with decentralized bridges would also make it MiCA compliant. He has described the network changes as ideas under community discussion that would take a while.",
      "sources": [
       {
        "kind": "tg",
@@ -20,6 +20,12 @@
        "chat": "Realio Network Official",
        "msg": 67159,
        "ts": "2026-12-12T05:22:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67325,
+       "ts": "2026-12-13T15:00:00Z"
       }
      ],
      "topic": "native-supply-consolidation"
