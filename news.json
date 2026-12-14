@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-14T11:27:16Z",
+ "updated": "2026-12-14T17:27:04Z",
  "days": [
   {
    "date": "2026-12-14",
-   "items": []
+   "items": [
+    {
+     "project": "Realio",
+     "title": "Derek says the native-chain consolidation idea would be settled by an on-chain vote",
+     "text": "Derek describes the consolidation idea as long-term technical clean-up that positions Realio for institutional crypto, and says he sees no conflict with holders' shorter-term interests. He agreed that any such proposal passes or fails by votes on chain.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67394,
+       "ts": "2026-12-14T15:57:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67397,
+       "ts": "2026-12-14T16:06:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67407,
+       "ts": "2026-12-14T17:13:00Z"
+      }
+     ],
+     "topic": "native-supply-consolidation"
+    }
+   ]
   },
   {
    "date": "2026-12-13",
