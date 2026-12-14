@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-13T05:28:23Z",
+ "updated": "2026-12-14T05:28:50Z",
  "days": [
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "tag": "COMPETITOR",
+     "title": "Lofty reports $101.49 million locked in tokenized real estate on Algorand",
+     "why": "Lofty competes with Freehold for fractional property investors, so its scale is the yardstick Freehold listings will be compared against.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/technology/74214",
+      "published": "2026-12-13T14:06:31Z"
+     },
+     "score": 3,
+     "topic": "lofty-tvl"
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "items": [
@@ -367,23 +384,6 @@
   {
    "date": "2026-11-15",
    "items": []
-  },
-  {
-   "date": "2026-11-14",
-   "items": [
-    {
-     "tag": "REAL ESTATE",
-     "title": "Japan-listed ASIAN STAR plans to tokenize Japanese real estate on BNB Chain",
-     "why": "Tokenized property from a listed company is coming to BNB Chain, where RIO also trades, which raises the bar Freehold will be compared against when it opens real estate issuance.",
-     "source": {
-      "outlet": "TokenPost",
-      "url": "https://www.tokenpost.com/news/business/57105",
-      "published": "2026-11-14T00:59:03Z"
-     },
-     "score": 4,
-     "topic": "asian-star-bnb-real-estate"
-    }
-   ]
   }
  ]
 }
