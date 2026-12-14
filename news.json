@@ -1,9 +1,24 @@
 {
- "updated": "2026-12-14T17:27:04Z",
+ "updated": "2026-12-14T23:27:20Z",
  "days": [
   {
    "date": "2026-12-14",
    "items": [
+    {
+     "project": "Freehold",
+     "title": "Freehold says tokenized stocks are coming to the platform in 2027",
+     "text": "Freehold announced that tokenized stocks will be added to the platform in 2027, with more details promised in the coming weeks.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "freehold_wallet",
+       "id": "2132550302985261272",
+       "ts": "2026-12-14T18:56:27Z"
+      }
+     ],
+     "key": true,
+     "topic": "freehold-tokenized-stocks"
+    },
     {
      "project": "Realio",
      "title": "Derek says the native-chain consolidation idea would be settled by an on-chain vote",
