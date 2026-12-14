@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-13T23:28:38Z",
+ "updated": "2026-12-14T05:28:38Z",
  "days": [
+  {
+   "date": "2026-12-14",
+   "items": []
+  },
   {
    "date": "2026-12-13",
    "items": [
@@ -952,25 +956,6 @@
   {
    "date": "2026-11-15",
    "items": []
-  },
-  {
-   "date": "2026-11-14",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Freehold Collection advertises with Hagerty and points newcomers to its early-access list",
-     "text": "Freehold describes the Freehold Collection as fractional ownership of collector cars, each tokenized individually and held in the buyer's own wallet. It says the first car opens soon and people on the early-access list get it first.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2121318704726134795",
-       "ts": "2026-11-13T19:06:06Z"
-      }
-     ],
-     "topic": "freehold-waitlist"
-    }
-   ]
   }
  ]
 }
