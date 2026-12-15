@@ -1,9 +1,29 @@
 {
- "updated": "2026-12-15T11:28:00Z",
+ "updated": "2026-12-15T17:28:27Z",
  "days": [
   {
    "date": "2026-12-15",
-   "items": []
+   "items": [
+    {
+     "project": "Realio",
+     "title": "Derek responds to rumours that the team sold RIO",
+     "text": "Asked about forum rumours of a team sale and a Realio rename, Derek told holders to rely on the official chats rather than forums, and described the sale being discussed as about $2,000 worth of RIO. He did not say who the seller was or address the rename question.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7399,
+       "ts": "2026-12-15T14:53:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7401,
+       "ts": "2026-12-15T14:58:00Z"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-14",
