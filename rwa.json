@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-14T05:28:50Z",
+ "updated": "2026-12-15T05:28:26Z",
  "days": [
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "tag": "CHAIN",
+     "title": "Ethereum's share of tokenized real-world assets falls to 36.5% as the market reaches $52.4 billion",
+     "why": "RIO still lives on Ethereum as well as its own chain, and tokenization spreading across many networks matters for the debate over consolidating RIO onto Realio's native chain and for where Freehold looks for issuers.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/investing/74863",
+      "published": "2026-12-14T21:31:37Z"
+     },
+     "score": 1
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "items": [
@@ -379,10 +395,6 @@
   },
   {
    "date": "2026-11-16",
-   "items": []
-  },
-  {
-   "date": "2026-11-15",
    "items": []
   }
  ]
