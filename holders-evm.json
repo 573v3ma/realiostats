@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-15",
   "source": "Reconstructed from the full ERC-20 transfer history via Alchemy getAssetTransfers, netted per address; monthly points are the holder distribution at each month-end.",
   "history_starts": "2024-10 (30 Oct 2024 migration; the current contracts carry no earlier history)",
   "chains": {
     "bnb": {
-      "total": 23279,
-      "gte_100": 11813,
-      "gte_1k": 6084,
-      "gte_10k": 1477,
-      "gte_100k": 186,
+      "total": 23304,
+      "gte_100": 11827,
+      "gte_1k": 6095,
+      "gte_10k": 1481,
+      "gte_100k": 188,
       "history": [
         {
           "month": "2024-10",
@@ -220,20 +220,20 @@
         },
         {
           "month": "2026-12",
-          "total": 23279,
-          "gte_100": 11813,
-          "gte_1k": 6084,
-          "gte_10k": 1477,
-          "gte_100k": 186
+          "total": 23304,
+          "gte_100": 11827,
+          "gte_1k": 6095,
+          "gte_10k": 1481,
+          "gte_100k": 188
         }
       ]
     },
     "ethereum": {
-      "total": 26086,
-      "gte_100": 15019,
-      "gte_1k": 6055,
-      "gte_10k": 1152,
-      "gte_100k": 119,
+      "total": 26084,
+      "gte_100": 14999,
+      "gte_1k": 6047,
+      "gte_10k": 1155,
+      "gte_100k": 124,
       "history": [
         {
           "month": "2024-10",
@@ -445,39 +445,39 @@
         },
         {
           "month": "2026-12",
-          "total": 26086,
-          "gte_100": 15019,
-          "gte_1k": 6055,
-          "gte_10k": 1152,
-          "gte_100k": 119
+          "total": 26084,
+          "gte_100": 14999,
+          "gte_1k": 6047,
+          "gte_10k": 1155,
+          "gte_100k": 124
         }
       ]
     }
   },
   "venues": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-15",
     "source": "Live balanceOf of the labelled exchange and DEX wallets listed in holders.json.",
     "bsc_exchanges": [
       {
         "entity": "KuCoin",
         "wallets": 5,
-        "rio": 36433584.42
+        "rio": 36267986.47
       },
       {
         "entity": "MEXC",
         "wallets": 2,
-        "rio": 2483736.24
+        "rio": 3556369.25
       },
       {
         "entity": "DEX pools (PancakeSwap, Uniswap)",
         "wallets": 6,
-        "rio": 3277439.16
+        "rio": 3492790.36
       },
       {
         "entity": "OKX",
         "note": "no active market",
         "wallets": 1,
-        "rio": 7449496.27
+        "rio": 7445904.49
       },
       {
         "entity": "CoinSpot",
@@ -489,24 +489,24 @@
         "entity": "Bitrue",
         "note": "no active market",
         "wallets": 1,
-        "rio": 232238.72
+        "rio": 181787.13
       }
     ],
     "eth_holders": [
       {
         "holder": "MEXC",
         "type": "Exchange",
-        "rio": 47650231.56
+        "rio": 47758393.73
       },
       {
         "holder": "Uniswap (V2, V3 + V4 pools)",
         "type": "DEX liquidity",
-        "rio": 3087194.67
+        "rio": 3309391.21
       },
       {
         "holder": "Base bridge",
         "type": "Bridge, backs Base",
-        "rio": 2131053.54
+        "rio": 2131225.21
       }
     ]
   },
@@ -685,6 +685,22 @@
         "MEXC": 47650231.56,
         "Uniswap (V2, V3 + V4 pools)": 3087194.67,
         "Base bridge": 2131053.54
+      }
+    },
+    {
+      "as_of": "2026-12-15",
+      "bsc_exchanges": {
+        "KuCoin": 36267986.47,
+        "MEXC": 3556369.25,
+        "DEX pools (PancakeSwap, Uniswap)": 3492790.36,
+        "OKX": 7445904.49,
+        "CoinSpot": 98543.44,
+        "Bitrue": 181787.13
+      },
+      "eth_holders": {
+        "MEXC": 47758393.73,
+        "Uniswap (V2, V3 + V4 pools)": 3309391.21,
+        "Base bridge": 2131225.21
       }
     }
   ]
