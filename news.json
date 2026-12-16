@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-15T23:28:20Z",
+ "updated": "2026-12-16T05:29:55Z",
  "days": [
+  {
+   "date": "2026-12-16",
+   "items": []
+  },
   {
    "date": "2026-12-15",
    "items": [
@@ -998,24 +1002,6 @@
       }
      ],
      "topic": "freehold-tokenization-studio"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Freehold collector car ad appears in the new Hagerty Drivers Club issue",
-     "text": "Derek shared the latest Hagerty Drivers Club issue, which carries a full-page Freehold ad for fractional ownership of collector cars, saying payment in BTC, ETH and USDC is accepted.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "derekboirun",
-       "id": "2122389236393660797",
-       "ts": "2026-11-16T18:00:00Z"
-      }
-     ]
     }
    ]
   }
