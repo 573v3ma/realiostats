@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-16T17:28:28Z",
+ "updated": "2026-12-16T23:28:38Z",
  "days": [
   {
    "date": "2026-12-16",
-   "items": []
+   "items": [
+    {
+     "project": "Districts",
+     "title": "Districts shares its December numbers",
+     "text": "Districts posted its December figures: 6,168 land pixels claimed, 720 staked, 12,303 DSTRX holders and 41.26M DSTRX staked. It also reports 96.1M RIO in total volume, 4.16M RIO secured in the land bank and 6.168M RIO burned.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "districts_xyz",
+       "id": "2133283391801868504",
+       "ts": "2026-12-16T19:29:29Z"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-15",
