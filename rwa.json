@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-15T05:28:26Z",
+ "updated": "2026-12-16T05:30:08Z",
  "days": [
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "tag": "REGULATION",
+     "title": "SEC staff lets WisdomTree run an ETF with tokenized and conventional shares side by side",
+     "why": "A US regulator accepting regulated fund shares that live directly onchain strengthens the case for issuer-sponsored tokens of the kind Freehold wants to bring to real-world assets.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/regulation/75772",
+      "published": "2026-12-15T15:45:07Z"
+     },
+     "score": 2,
+     "key": true,
+     "topic": "sec-tokenized-etf"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "items": [
@@ -391,10 +409,6 @@
   },
   {
    "date": "2026-11-17",
-   "items": []
-  },
-  {
-   "date": "2026-11-16",
    "items": []
   }
  ]
