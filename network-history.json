@@ -7119,29 +7119,29 @@
   ]
  },
  {
-  "ts": "2026-12-16T01:49:10Z",
+  "ts": "2026-12-16T16:32:48Z",
   "lcd": "https://rest.cosmos.directory/realio",
-  "height": 21046381,
+  "height": 21055624,
   "native_cap": 175000000,
-  "ario_supply": 87585834.87,
-  "unminted": 87414165.13,
+  "ario_supply": 87600867.92,
+  "unminted": 87399132.08,
   "mint": {
    "inflation_rate": 0.08,
    "blocks_per_year": 6311520.0,
    "assumed_block_time_s": 4.9966
   },
-  "block_time_s": 5.6534,
+  "block_time_s": 5.6918,
   "block_time_span": 20000,
-  "block_adjust_factor": 0.883818,
-  "annual_emission_nominal": 6993133.21,
-  "annual_emission_adjusted": 6180660.06,
-  "daily_emission_adjusted": 16933.32,
+  "block_adjust_factor": 0.877862,
+  "annual_emission_nominal": 6991930.57,
+  "annual_emission_adjusted": 6137952.36,
+  "daily_emission_adjusted": 16816.31,
   "community_tax": 0.02,
   "staking": {
-   "bonded_weight": 133610825.3,
-   "not_bonded": 15434001.03,
+   "bonded_weight": 131405752.67,
+   "not_bonded": 17644830.46,
    "on_inactive_validators": 12271961.15,
-   "unbonding": 3162039.88,
+   "unbonding": 5372869.31,
    "bond_denom": "stake",
    "max_validators": 100,
    "min_commission_rate": 0.05,
@@ -7150,13 +7150,13 @@
     {
      "denom": "ario",
      "label": "RIO",
-     "amount": 71330310.65,
-     "pct_of_pool": 47.7
+     "amount": 71336045.59,
+     "pct_of_pool": 47.71
     },
     {
      "denom": "erc20:0xb841F365D5221Bed66d60E69094418D8C2aa5A44",
      "label": "DSTRX",
-     "amount": 45665911.63,
+     "amount": 45665933.48,
      "pct_of_pool": 30.54
     },
     {
@@ -7166,28 +7166,28 @@
      "pct_of_pool": 21.76
     }
    ],
-   "multistaking_pool_total": 149529611.85,
-   "rio_pct_of_pool": 47.7,
+   "multistaking_pool_total": 149535368.64,
+   "rio_pct_of_pool": 47.71,
    "pool_vs_staked_delta_pct": 0.325
   },
   "validators": {
    "active": 50,
    "jailed_in_set": 0,
    "nakamoto_coefficient": 6,
-   "top5_pct": 30.55,
-   "top10_pct": 55.6,
+   "top5_pct": 31.06,
+   "top10_pct": 56.53,
    "commission_min": 0.05,
    "commission_median": 0.05,
    "commission_max": 0.1
   },
   "yield_ladder": {
    "mint_parameter": 0.08,
-   "official_apr": 0.05234,
-   "block_adjusted": 0.046259,
-   "after_community_tax": 0.045334,
-   "after_min_commission": 0.043067,
-   "after_med_commission": 0.043067,
-   "after_max_commission": 0.0408
+   "official_apr": 0.053209,
+   "block_adjusted": 0.04671,
+   "after_community_tax": 0.045776,
+   "after_min_commission": 0.043487,
+   "after_med_commission": 0.043487,
+   "after_max_commission": 0.041198
   },
   "flags": [
    "lcd_failed:realio-api.noders.services"

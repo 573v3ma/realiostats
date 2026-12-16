@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T01:49:06Z",
+  "generated_at": "2026-12-16T16:32:43Z",
   "source": "coingecko",
   "note": "Exchange-reported 24h volume and price. Informational only; not used by the supply-integrity checks.",
-  "latest_usd": 164345.12,
-  "change_24h_pct": 0.66,
+  "latest_usd": 155743.91,
+  "change_24h_pct": -19.41,
   "daily": [
     {
       "date": "2026-11-17",
@@ -123,11 +123,11 @@
     },
     {
       "date": "2026-12-16",
-      "volume_usd": 164345.11574836
+      "volume_usd": 155743.90637343
     }
   ],
-  "price_latest_usd": 0.02007002,
-  "price_change_24h_pct": 3.05,
+  "price_latest_usd": 0.01973524,
+  "price_change_24h_pct": -7.15,
   "price_daily": [
     {
       "date": "2026-11-17",
@@ -247,7 +247,7 @@
     },
     {
       "date": "2026-12-16",
-      "price_usd": 0.02007002
+      "price_usd": 0.01973524
     }
   ]
 }

@@ -1,70 +1,98 @@
 {
- "as_of": "2026-12-16T01:49:10Z",
+ "as_of": "2026-12-16T16:32:48Z",
  "threshold_rio": 100000,
  "window_days": 30,
- "window_start": "2026-11-16T01:49:10Z",
+ "window_start": "2026-11-16T16:32:48Z",
  "source": "Public keyless endpoints, see fetch_large_transfers.py. Labels from holders.json and known bridge, module and treasury addresses.",
  "chains": {
   "bnb": {
-   "cursor": 139596226,
+   "cursor": 139713922,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1794793750,
-   "updated": "2026-12-16T01:49:10Z",
-   "seconds": 10.7
+   "coverage_from": 1794846768,
+   "updated": "2026-12-16T16:32:48Z",
+   "seconds": 10.1
   },
   "eth": {
-   "cursor": 26639696,
+   "cursor": 26644102,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1794793750,
-   "updated": "2026-12-16T01:49:10Z",
-   "seconds": 3.8
+   "coverage_from": 1794846768,
+   "updated": "2026-12-16T16:32:48Z",
+   "seconds": 5.7
   },
   "base": {
-   "cursor": 70977025,
+   "cursor": 71242117,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1794793750,
-   "updated": "2026-12-16T01:49:10Z",
-   "seconds": 1.6
+   "coverage_from": 1794846768,
+   "updated": "2026-12-16T16:32:48Z",
+   "seconds": 4.1
   },
   "solana": {
-   "cursor": "5tM5XcHuKTUzsgdS6jgXV6YShFDKiDfL3Qt8RYedGKxEiTnsrsxnD6hNPehswvGJwrB1x6f9FoLABDmfTa129TyS",
+   "cursor": "5Gzin6c1xaigVQ5Q4g4LgG6BQUHAuThH8hBAAnH4ZoetyuNqCsWf74QfS7Rcx2QR6A1EFAzgxUqBFzT9YGHi6MGv",
    "source": "https://api.mainnet-beta.solana.com",
    "status": "ok",
-   "coverage_from": 1794793750,
-   "updated": "2026-12-16T01:49:10Z",
-   "seconds": 15.9
+   "coverage_from": 1794846768,
+   "updated": "2026-12-16T16:32:48Z",
+   "seconds": 2.6
   },
   "algorand": {
-   "cursor": 67922458,
+   "cursor": 67941319,
    "source": "https://mainnet-idx.algonode.cloud",
    "status": "ok",
-   "coverage_from": 1794793750,
-   "updated": "2026-12-16T01:49:10Z",
+   "coverage_from": 1794846768,
+   "updated": "2026-12-16T16:32:48Z",
    "seconds": 0.2
   },
   "stellar": {
-   "cursor": 66018898,
+   "cursor": 66029497,
    "source": "https://rpc.lightsail.network",
    "status": "ok",
-   "coverage_from": 1794793750,
-   "updated": "2026-12-16T01:49:10Z",
-   "seconds": 1.4
+   "coverage_from": 1794846768,
+   "updated": "2026-12-16T16:32:48Z",
+   "seconds": 0.8
   },
   "native": {
-   "cursor": 21046390,
+   "cursor": 21055630,
    "source": "https://rpc.realio.network",
-   "block_time_s": 5.661,
-   "exact_time_from_height": 20946390,
+   "block_time_s": 5.668,
+   "exact_time_from_height": 20955630,
    "status": "ok",
-   "coverage_from": 1794793750,
-   "updated": "2026-12-16T01:49:10Z",
-   "seconds": 4.9
+   "coverage_from": 1794846768,
+   "updated": "2026-12-16T16:32:48Z",
+   "seconds": 3.2
   }
  },
  "transfers": [
+  {
+   "id": "native:05D9BF49665F31AE98FF6BCC87088AEEF729C7F0DE903D479C92A45A88912319:0:1",
+   "chain": "native",
+   "ts": 1797390645,
+   "amount": 342631.0,
+   "from": "realio1vqu8rska6swzdmnhf90zuv0xmelej4lqy8p7gj",
+   "to": "realio185xl9pcyastxaxyzpyagys53rfwsgvukse87a3",
+   "tx": "05D9BF49665F31AE98FF6BCC87088AEEF729C7F0DE903D479C92A45A88912319",
+   "block": 21047249,
+   "msg": "MsgEthereumTx",
+   "kind": "wallet",
+   "from_label": "EVM module",
+   "to_label": null
+  },
+  {
+   "id": "native:05D9BF49665F31AE98FF6BCC87088AEEF729C7F0DE903D479C92A45A88912319:0:2",
+   "chain": "native",
+   "ts": 1797390645,
+   "amount": 342631.0,
+   "from": "realio16httrf9hldgn5vgl8pa63rv0aq55a0u9cge7wa",
+   "to": "realio1vqu8rska6swzdmnhf90zuv0xmelej4lqy8p7gj",
+   "tx": "05D9BF49665F31AE98FF6BCC87088AEEF729C7F0DE903D479C92A45A88912319",
+   "block": 21047249,
+   "msg": "MsgEthereumTx",
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": "EVM module"
+  },
   {
    "id": "bnb:0x0858a238e5568b7beef8c83bfe1ec0ef85cca247fc8636466f8b42fdbbeed720:483",
    "chain": "bnb",

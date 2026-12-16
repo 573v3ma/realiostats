@@ -1,8 +1,8 @@
 {
- "as_of": "2026-12-16T01:49:10Z",
- "height": 21046381,
+ "as_of": "2026-12-16T16:32:48Z",
+ "height": 21055624,
  "source": "cosmos/staking/v1beta1/validators (BOND_STATUS_BONDED)",
- "bonded_weight": 133610825.3,
+ "bonded_weight": 131405752.67,
  "validators": [
   {
    "moniker": "Teshy - DSTRX",
@@ -18,7 +18,7 @@
   },
   {
    "moniker": "min fee \ud83d\udd25STAVR\ud83d\udd25 REStake ON\u2705",
-   "weight": 7751287.8,
+   "weight": 7751288.01,
    "commission": 0.05,
    "jailed": false
   },
@@ -36,7 +36,7 @@
   },
   {
    "moniker": "Teshy RIO",
-   "weight": 7342201.26,
+   "weight": 7342355.0,
    "commission": 0.05,
    "jailed": false
   },
@@ -66,13 +66,13 @@
   },
   {
    "moniker": "Realiostats.com \ud83d\uddfd REStake\u2705",
-   "weight": 4789998.18,
+   "weight": 4795579.18,
    "commission": 0.05,
    "jailed": false
   },
   {
    "moniker": "KonsorTech | DSTRX",
-   "weight": 4272479.37,
+   "weight": 4022479.37,
    "commission": 0.05,
    "jailed": false
   },
@@ -84,7 +84,7 @@
   },
   {
    "moniker": "NodesHub | DSTRX ",
-   "weight": 3628352.46,
+   "weight": 3628374.31,
    "commission": 0.05,
    "jailed": false
   },
@@ -97,12 +97,6 @@
   {
    "moniker": "Rose RST Node",
    "weight": 3499069.9,
-   "commission": 0.05,
-   "jailed": false
-  },
-  {
-   "moniker": "dnsarz | DSTRX",
-   "weight": 3355198.36,
    "commission": 0.05,
    "jailed": false
   },
@@ -125,26 +119,32 @@
    "jailed": false
   },
   {
-   "moniker": "Indonode | DSTRX | Low Fees",
-   "weight": 2945911.88,
-   "commission": 0.05,
-   "jailed": false
-  },
-  {
    "moniker": "Decentrio | RST",
    "weight": 2938023.14,
    "commission": 0.05,
    "jailed": false
   },
   {
-   "moniker": "Vinjan.Inc | DSTRX",
-   "weight": 2905024.18,
+   "moniker": "Blockval",
+   "weight": 2646630.72,
    "commission": 0.05,
    "jailed": false
   },
   {
-   "moniker": "Blockval",
-   "weight": 2646630.72,
+   "moniker": "dnsarz | DSTRX",
+   "weight": 2469299.04,
+   "commission": 0.05,
+   "jailed": false
+  },
+  {
+   "moniker": "Indonode | DSTRX | Low Fees",
+   "weight": 2446536.72,
+   "commission": 0.05,
+   "jailed": false
+  },
+  {
+   "moniker": "Vinjan.Inc | DSTRX",
+   "weight": 2329469.23,
    "commission": 0.05,
    "jailed": false
   },
