@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-17T11:28:04Z",
+ "updated": "2026-12-17T17:27:57Z",
  "days": [
   {
    "date": "2026-12-17",
-   "items": []
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Freehold KYC duplicate-document errors come from two Freehold accounts sharing one KYC",
+     "text": "Derek says the 'documents submitted on another profile' rejection only happens when two Freehold accounts carry the same KYC, and that the older app used a different KYC provider. Affected holders should open a support ticket.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67475,
+       "ts": "2026-12-17T16:36:00Z"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-16",
