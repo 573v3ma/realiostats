@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-16T05:30:08Z",
+ "updated": "2026-12-17T05:29:32Z",
  "days": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "tag": "MARKET",
+     "title": "St. Louis Fed analysis says tokenized assets could widen access to global markets",
+     "why": "A Federal Reserve bank now groups tokenized real estate with tokenized equities and bonds as one asset class, which is the market Freehold is built to issue into.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/technology/76765",
+      "published": "2026-12-16T18:12:44Z"
+     },
+     "score": 1
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "items": [
@@ -406,10 +422,6 @@
      "topic": "cse-project-bedrock"
     }
    ]
-  },
-  {
-   "date": "2026-11-17",
-   "items": []
   }
  ]
 }
