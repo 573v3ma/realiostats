@@ -1,70 +1,124 @@
 {
- "as_of": "2026-12-17T12:10:26Z",
+ "as_of": "2026-12-18T11:50:27Z",
  "threshold_rio": 100000,
  "window_days": 30,
- "window_start": "2026-11-17T12:10:26Z",
+ "window_start": "2026-11-18T11:50:27Z",
  "source": "Public keyless endpoints, see fetch_large_transfers.py. Labels from holders.json and known bridge, module and treasury addresses.",
  "chains": {
   "bnb": {
-   "cursor": 139870885,
+   "cursor": 140060145,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1794917426,
-   "updated": "2026-12-17T12:10:26Z",
-   "seconds": 2.4
+   "coverage_from": 1795002627,
+   "updated": "2026-12-18T11:50:27Z",
+   "seconds": 3.6
   },
   "eth": {
-   "cursor": 26649967,
+   "cursor": 26657045,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1794917426,
-   "updated": "2026-12-17T12:10:26Z",
-   "seconds": 1.0
+   "coverage_from": 1795002627,
+   "updated": "2026-12-18T11:50:27Z",
+   "seconds": 1.7
   },
   "base": {
-   "cursor": 71595345,
+   "cursor": 72021362,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1794917426,
-   "updated": "2026-12-17T12:10:26Z",
-   "seconds": 0.7
+   "coverage_from": 1795002627,
+   "updated": "2026-12-18T11:50:27Z",
+   "seconds": 1.4
   },
   "solana": {
    "cursor": "2xziKhH1YpZNAS9Z4DN9eTHDt5dboz8AqssDuA4Vbb21akCTbXbwoFCzYAEsNB4HVZVvh4HmMkaRNoxfgJ8NGbS",
    "source": "https://api.mainnet-beta.solana.com",
    "status": "ok",
-   "coverage_from": 1794917426,
-   "updated": "2026-12-17T12:10:26Z",
-   "seconds": 3.5
+   "coverage_from": 1795002627,
+   "updated": "2026-12-18T11:50:27Z",
+   "seconds": 0.4
   },
   "algorand": {
-   "cursor": 67966594,
+   "cursor": 67997004,
    "source": "https://mainnet-idx.algonode.cloud",
    "status": "ok",
-   "coverage_from": 1794917426,
-   "updated": "2026-12-17T12:10:26Z",
-   "seconds": 0.2
+   "coverage_from": 1795002627,
+   "updated": "2026-12-18T11:50:27Z",
+   "seconds": 0.1
   },
   "stellar": {
-   "cursor": 66043624,
+   "cursor": 66060660,
    "source": "https://rpc.lightsail.network",
    "status": "ok",
-   "coverage_from": 1794917426,
-   "updated": "2026-12-17T12:10:26Z",
-   "seconds": 0.5
+   "coverage_from": 1795002627,
+   "updated": "2026-12-18T11:50:27Z",
+   "seconds": 1.2
   },
   "native": {
-   "cursor": 21068027,
+   "cursor": 21083089,
    "source": "https://rpc.realio.network",
-   "block_time_s": 5.673,
-   "exact_time_from_height": 20968027,
+   "block_time_s": 5.672,
+   "exact_time_from_height": 20983089,
    "status": "ok",
-   "coverage_from": 1794917426,
-   "updated": "2026-12-17T12:10:26Z",
-   "seconds": 2.0
+   "coverage_from": 1795002627,
+   "updated": "2026-12-18T11:50:27Z",
+   "seconds": 2.1
   }
  },
  "transfers": [
+  {
+   "id": "eth:0xa2d2d56813b99ca6e73e431c177190af817414a8a3900f5d92681858b6699bc7:930",
+   "chain": "eth",
+   "ts": 1797584255,
+   "amount": 100000.0,
+   "from": "0xb279c457d0d129b95f3928ac84991221e2319ce1",
+   "to": "0x4fa1fef43a89cdb9d3c56a2b534bacf0c7d07a83",
+   "tx": "0xa2d2d56813b99ca6e73e431c177190af817414a8a3900f5d92681858b6699bc7",
+   "block": 26656185,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
+  {
+   "id": "bnb:0xa1d0fa4e36dfda67e0daa9489a357fb2ea77c151baef84b070834f73b90d0735:179",
+   "chain": "bnb",
+   "ts": 1797548649,
+   "amount": 100000.0,
+   "from": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+   "to": "0xcded3bb9d2dc98f6e4e772095b48051acfb84df9",
+   "tx": "0xa1d0fa4e36dfda67e0daa9489a357fb2ea77c151baef84b070834f73b90d0735",
+   "block": 139957987,
+   "kind": "withdrawal",
+   "from_label": "KuCoin",
+   "to_label": null
+  },
+  {
+   "id": "native:BCB7602145E4CF10325AA50CA66C9F3580F05AED4F792D8C6A79EC7E8C37EF60:0:1",
+   "chain": "native",
+   "ts": 1797543250,
+   "amount": 145587.0,
+   "from": "realio1vqu8rska6swzdmnhf90zuv0xmelej4lqy8p7gj",
+   "to": "realio185xl9pcyastxaxyzpyagys53rfwsgvukse87a3",
+   "tx": "BCB7602145E4CF10325AA50CA66C9F3580F05AED4F792D8C6A79EC7E8C37EF60",
+   "block": 21074004,
+   "msg": "MsgEthereumTx",
+   "kind": "wallet",
+   "from_label": "EVM module",
+   "to_label": null
+  },
+  {
+   "id": "native:BCB7602145E4CF10325AA50CA66C9F3580F05AED4F792D8C6A79EC7E8C37EF60:0:2",
+   "chain": "native",
+   "ts": 1797543250,
+   "amount": 145587.0,
+   "from": "realio1akhhgpe0jlksun3sstscydgkt89fg4mc637v4n",
+   "to": "realio1vqu8rska6swzdmnhf90zuv0xmelej4lqy8p7gj",
+   "tx": "BCB7602145E4CF10325AA50CA66C9F3580F05AED4F792D8C6A79EC7E8C37EF60",
+   "block": 21074004,
+   "msg": "MsgEthereumTx",
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": "EVM module"
+  },
   {
    "id": "bnb:0x77a4ee235ef888824888bbac0155e52246c388a6a7be291384ac46f1d95381fd:307",
    "chain": "bnb",
