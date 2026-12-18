@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17T05:29:32Z",
+ "updated": "2026-12-18T05:30:26Z",
  "days": [
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "tag": "MARKET",
+     "title": "Tokenized assets grew 42% this year while crypto fell to its yearly low, Birdeye data shows",
+     "why": "Demand for tokenized assets held up through the crypto sell-off, which is the buyer base Freehold needs, even while RIO itself trades with the crypto market.",
+     "source": {
+      "outlet": "TokenPost",
+      "url": "https://www.tokenpost.com/news/insights/77901",
+      "published": "2026-12-18T03:21:08Z"
+     },
+     "score": 2
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "items": [
@@ -403,23 +419,6 @@
      },
      "score": 1,
      "topic": "bnb-rwa-holders"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "items": [
-    {
-     "tag": "REAL ESTATE",
-     "title": "Canadian Securities Exchange pilots tokenized private real estate with Ocree and Apex",
-     "why": "Freehold wants to be where issuers tokenize property, and here an established exchange and a large fund administrator test the same thing on rails investors already use, with secondary trading planned next.",
-     "source": {
-      "outlet": "Ledger Insights",
-      "url": "https://www.ledgerinsights.com/ocree-canadian-securities-exchange-apex-launch-tokenized-real-estate-pilot/",
-      "published": "2026-11-17T18:52:34Z"
-     },
-     "score": 3,
-     "topic": "cse-project-bedrock"
     }
    ]
   }
