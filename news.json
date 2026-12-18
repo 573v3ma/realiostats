@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-17T23:28:05Z",
+ "updated": "2026-12-18T05:30:11Z",
  "days": [
+  {
+   "date": "2026-12-18",
+   "items": []
+  },
   {
    "date": "2026-12-17",
    "items": [
@@ -992,10 +996,6 @@
      "topic": "freehold-collection-waitlist"
     }
    ]
-  },
-  {
-   "date": "2026-11-18",
-   "items": []
   }
  ]
 }
