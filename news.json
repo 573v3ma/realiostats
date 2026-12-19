@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-18T23:27:24Z",
+ "updated": "2026-12-19T05:29:02Z",
  "days": [
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Freehold users can now switch between self-custody and custody assist wallets",
+     "text": "Freehold now lets users choose a wallet type: self-custody, where they hold the keys and sign with a master password, or custody assist, where Freehold stores an encrypted copy of the key and signs on request. Users can switch back. Derek says the team recommends full self-custody with device-based key generation.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "freehold_wallet",
+       "id": "2133956754790617566",
+       "ts": "2026-12-18T16:05:11Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67500,
+       "ts": "2026-12-19T00:55:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "freehold-wallet-custody"
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "items": []
@@ -977,25 +1003,6 @@
   {
    "date": "2026-11-20",
    "items": []
-  },
-  {
-   "date": "2026-11-19",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Freehold invites early-access requests for shares of its Ferrari 488 Pista",
-     "text": "Freehold says cars like its Satin Bianco Italia Ferrari, with fewer than 400 miles, usually trade privately between people who know each other, and that buyers will soon be able to own a share of one. It points interested buyers to its early-access list.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2123490399662563686",
-       "ts": "2026-11-19T18:55:38Z"
-      }
-     ],
-     "topic": "freehold-collection-waitlist"
-    }
-   ]
   }
  ]
 }
