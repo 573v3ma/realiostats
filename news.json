@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:29:02Z",
+ "updated": "2026-12-19T11:28:31Z",
  "days": [
   {
    "date": "2026-12-19",
@@ -24,6 +24,25 @@
      ],
      "key": true,
      "topic": "freehold-wallet-custody"
+    },
+    {
+     "project": "Freehold",
+     "title": "Derek confirms Freehold issues its tokens on the Realio native chain",
+     "text": "Asked whether the collector car token will be deployed on native RIO, Derek said Freehold issues on the native chain. He also invited developers in the community to build their own projects on the network, such as a DEX, and named Eduardo as the contact for technical questions.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7507,
+       "ts": "2026-12-19T09:05:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7489,
+       "ts": "2026-12-19T07:39:00Z"
+      }
+     ]
     }
    ]
   },
