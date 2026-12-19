@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:28:31Z",
+ "updated": "2026-12-19T17:27:20Z",
  "days": [
   {
    "date": "2026-12-19",
@@ -41,6 +41,25 @@
        "chat": "Freehold Official",
        "msg": 7489,
        "ts": "2026-12-19T07:39:00Z"
+      }
+     ]
+    },
+    {
+     "project": "Freehold",
+     "title": "Derek explains the LMX token collapse and thin RST liquidity",
+     "text": "Derek says the bitcoin mining company behind the LMX tokenized fund went bankrupt, so the token became nearly worthless, and that the company was not affiliated with Realio. He says RST trades thinly because market makers cannot handle securities and most crypto traders avoid KYC.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7520,
+       "ts": "2026-12-19T13:48:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7532,
+       "ts": "2026-12-19T14:25:00Z"
       }
      ]
     }
