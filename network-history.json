@@ -7417,5 +7417,80 @@
   "flags": [
    "lcd_failed:realio-api.noders.services"
   ]
+ },
+ {
+  "ts": "2026-12-21T13:55:46Z",
+  "lcd": "https://rest.cosmos.directory/realio",
+  "height": 21130231,
+  "native_cap": 175000000,
+  "ario_supply": 85689070.66,
+  "unminted": 89310929.34,
+  "mint": {
+   "inflation_rate": 0.08,
+   "blocks_per_year": 6311520.0,
+   "assumed_block_time_s": 4.9966
+  },
+  "block_time_s": 5.6544,
+  "block_time_span": 20000,
+  "block_adjust_factor": 0.883658,
+  "annual_emission_nominal": 7144874.35,
+  "annual_emission_adjusted": 6313625.75,
+  "daily_emission_adjusted": 17297.6,
+  "community_tax": 0.02,
+  "staking": {
+   "bonded_weight": 125508360.65,
+   "not_bonded": 22838046.89,
+   "on_inactive_validators": 8524456.29,
+   "unbonding": 14313590.61,
+   "bond_denom": "stake",
+   "max_validators": 100,
+   "min_commission_rate": 0.05,
+   "unbonding_time": "604800s",
+   "pool_by_denom": [
+    {
+     "denom": "ario",
+     "label": "RIO",
+     "amount": 70533491.66,
+     "pct_of_pool": 47.39
+    },
+    {
+     "denom": "erc20:0xb841F365D5221Bed66d60E69094418D8C2aa5A44",
+     "label": "DSTRX",
+     "amount": 45764662.08,
+     "pct_of_pool": 30.75
+    },
+    {
+     "denom": "arst",
+     "label": "RST",
+     "amount": 32533389.57,
+     "pct_of_pool": 21.86
+    }
+   ],
+   "multistaking_pool_total": 148831543.31,
+   "rio_pct_of_pool": 47.39,
+   "pool_vs_staked_delta_pct": 0.327
+  },
+  "validators": {
+   "active": 49,
+   "jailed_in_set": 0,
+   "nakamoto_coefficient": 5,
+   "top5_pct": 34.94,
+   "top10_pct": 59.36,
+   "commission_min": 0.05,
+   "commission_median": 0.05,
+   "commission_max": 0.1
+  },
+  "yield_ladder": {
+   "mint_parameter": 0.08,
+   "official_apr": 0.056927,
+   "block_adjusted": 0.050304,
+   "after_community_tax": 0.049298,
+   "after_min_commission": 0.046833,
+   "after_med_commission": 0.046833,
+   "after_max_commission": 0.044369
+  },
+  "flags": [
+   "lcd_failed:realio-api.noders.services"
+  ]
  }
 ]
