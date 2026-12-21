@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-21T17:27:28Z",
+ "updated": "2026-12-21T23:28:09Z",
  "days": [
   {
    "date": "2026-12-21",
-   "items": []
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Freehold now uses passkeys as the sign-in on Web, iOS and Android",
+     "text": "Freehold says passkeys are now the way to sign in: open the app and confirm with Face ID, Touch ID or your device passcode. The change is live on the web app and on iOS and Android.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "freehold_wallet",
+       "id": "2135113137653252577",
+       "ts": "2026-12-21T20:40:15Z"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-20",
