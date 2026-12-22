@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-21T23:28:09Z",
+ "updated": "2026-12-22T05:28:32Z",
  "days": [
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "project": "Realio",
+     "title": "Derek says Algorand holder claims will be the last to go live",
+     "text": "Asked whether claims are live for Algorand holders, Derek said they will take the longest: they come after all staking claims are done, and the team is focusing on v1 accounts first.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67616,
+       "ts": "2026-12-22T01:44:00Z"
+      }
+     ]
+    },
+    {
+     "project": "Freehold",
+     "title": "Derek says the team is preparing a surprise for the Ferrari token launch",
+     "text": "Derek says the team is working on a surprise for the Ferrari token launch, and asked holders not to read more into it than that. He gave no date or details.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7586,
+       "ts": "2026-12-22T00:36:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67614,
+       "ts": "2026-12-22T00:36:00Z"
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "items": [
@@ -1000,59 +1037,6 @@
       }
      ],
      "topic": "freehold-tokenization-studio"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Derek says claims are days away, not weeks, and outlines the claim steps",
-     "text": "Derek says the claims portal is almost ready and that, in his view, claiming is days away rather than weeks. Holders will first claim their v1 accounts, then a second process will verify and unlock staked coins. RSTs in old accounts follow the same process. Other lost crypto claims follow the FBI investigation.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7161,
-       "ts": "2026-11-22T16:45:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7162,
-       "ts": "2026-11-22T16:47:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7165,
-       "ts": "2026-11-22T16:51:00Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 66319,
-       "ts": "2026-11-22T13:06:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-claims-portal"
-    },
-    {
-     "project": "Realio",
-     "title": "Algorand and Stellar RIO holders will get a manual claim process to bridge out",
-     "text": "Derek says people holding RIO on Algorand or Stellar will go through a manual claim process to bridge out. It may take a little longer than the main claims, and more information will be shared once it is available.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7163,
-       "ts": "2026-11-22T16:48:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "algorand-stellar-holders"
     }
    ]
   }
