@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:27:50Z",
+ "updated": "2026-12-22T17:28:05Z",
  "days": [
   {
    "date": "2026-12-22",
@@ -33,6 +33,25 @@
        "chat": "Realio Network Official",
        "msg": 67614,
        "ts": "2026-12-22T00:36:00Z"
+      }
+     ]
+    },
+    {
+     "project": "Freehold",
+     "title": "Derek says Freehold is a non-custodial wallet for any token",
+     "text": "Derek says Freehold works as a regular non-custodial wallet that can hold any token and connect to web3 apps through WalletConnect. He recommends withdrawing from exchanges to a non-custodial wallet such as Freehold or MetaMask.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7595,
+       "ts": "2026-12-22T14:33:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7597,
+       "ts": "2026-12-22T15:37:00Z"
       }
      ]
     }
