@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:27:35Z",
+ "updated": "2026-12-23T23:29:23Z",
  "days": [
   {
    "date": "2026-12-23",
@@ -7,7 +7,7 @@
     {
      "project": "Freehold",
      "title": "Derek says Freehold will soon offer access to decentralized tokenized stocks",
-     "text": "Derek says Freehold will very soon become a one stop wallet for decentralized tokenized stocks, an easy add because it is built for any on-chain, non-custodial real world asset. He notes spot volume in tokenized stocks is still low, with most trading on perpetuals.",
+     "text": "Derek says Freehold will very soon become a one stop wallet for decentralized tokenized stocks, built for any on-chain, non-custodial asset. He adds it is still an uphill battle: spot volume is low and nearly all major stock issuers declined the OKX and ICE issuance.",
      "sources": [
       {
        "kind": "tg",
@@ -26,10 +26,61 @@
        "chat": "Freehold Official",
        "msg": 7624,
        "ts": "2026-12-23T16:14:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7630,
+       "ts": "2026-12-23T17:49:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7631,
+       "ts": "2026-12-23T17:50:00Z"
       }
      ],
      "key": true,
      "topic": "freehold-tokenized-stocks"
+    },
+    {
+     "project": "Freehold",
+     "title": "Derek says the car token will be bought with USDC, BTC or ETH on Ethereum",
+     "text": "Derek says Freehold tokens are issued on the Realio mainnet and reach Ethereum liquidity through an IBC bridge, so the car token is bought with USDC, BTC or ETH on Ethereum. Native DEX pairs will trade against RIO once a native DEX is available.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7634,
+       "ts": "2026-12-23T18:53:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7637,
+       "ts": "2026-12-23T18:54:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7640,
+       "ts": "2026-12-23T19:03:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7641,
+       "ts": "2026-12-23T19:04:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7642,
+       "ts": "2026-12-23T19:41:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "freehold-token-trading"
     },
     {
      "project": "Districts",
