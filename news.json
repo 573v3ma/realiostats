@@ -1,9 +1,52 @@
 {
- "updated": "2026-12-23T11:28:21Z",
+ "updated": "2026-12-23T17:27:35Z",
  "days": [
   {
    "date": "2026-12-23",
-   "items": []
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Derek says Freehold will soon offer access to decentralized tokenized stocks",
+     "text": "Derek says Freehold will very soon become a one stop wallet for decentralized tokenized stocks, an easy add because it is built for any on-chain, non-custodial real world asset. He notes spot volume in tokenized stocks is still low, with most trading on perpetuals.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7620,
+       "ts": "2026-12-23T15:55:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7623,
+       "ts": "2026-12-23T16:13:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7624,
+       "ts": "2026-12-23T16:14:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "freehold-tokenized-stocks"
+    },
+    {
+     "project": "Districts",
+     "title": "Derek says the team is focused on Freehold deployments, not Districts, for now",
+     "text": "Asked about Districts, Derek says the team is currently focused on Freehold deployments and does not want to spread its focus in a bear market.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7626,
+       "ts": "2026-12-23T16:31:00Z"
+      }
+     ],
+     "key": true,
+     "topic": "districts-focus"
+    }
+   ]
   },
   {
    "date": "2026-12-22",
