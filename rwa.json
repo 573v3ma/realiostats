@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-23T05:30:29Z",
+ "updated": "2026-12-24T05:30:28Z",
  "days": [
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "tag": "REGULATION",
+     "title": "SEC still plans rules for self-custody wallets and onchain trading of tokenized securities",
+     "why": "Freehold plans to offer decentralized tokenized stocks from a self-custody wallet, so these rules decide how open that path stays, and a Democratic Congress could push back on them.",
+     "source": {
+      "outlet": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "published": "2026-12-23T19:31:00Z"
+     },
+     "score": 3,
+     "topic": "sec-tokenized-securities-rules"
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "items": [
@@ -366,10 +383,6 @@
   },
   {
    "date": "2026-11-25",
-   "items": []
-  },
-  {
-   "date": "2026-11-24",
    "items": []
   }
  ]
