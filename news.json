@@ -1,9 +1,35 @@
 {
- "updated": "2026-12-24T17:27:24Z",
+ "updated": "2026-12-24T23:27:40Z",
  "days": [
   {
    "date": "2026-12-24",
    "items": [
+    {
+     "project": "Freehold",
+     "title": "Derek teases a new Freehold Collection release",
+     "text": "Derek posted on X that a new Freehold Collection release is coming soon, sharing two preview images. No date or details were given.",
+     "sources": [
+      {
+       "kind": "x",
+       "handle": "derekboirun",
+       "id": "2136241237040513052",
+       "ts": "2026-12-24T23:22:55Z"
+      }
+     ]
+    },
+    {
+     "project": "Realio",
+     "title": "Derek asks holders of RIO on Stellar to do nothing with those tokens",
+     "text": "Asked in the official Telegram group what to do with tokens on the Stellar network, Derek replied that holders should do nothing with them.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67708,
+       "ts": "2026-12-24T19:07:00Z"
+      }
+     ]
+    },
     {
      "project": "Realio",
      "title": "Derek says a functional native DEX may already be ready, but he is not sure",
