@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-23T23:29:23Z",
+ "updated": "2026-12-24T05:30:14Z",
  "days": [
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "project": "Realio",
+     "title": "Derek says a functional native DEX may already be ready, but he is not sure",
+     "text": "Asked how far along the native decentralized exchange is, Derek says that the last he saw, a fully functional DEX was ready, but he is not completely certain.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7645,
+       "ts": "2026-12-24T00:06:00Z"
+      }
+     ],
+     "topic": "native-dex"
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "items": [
@@ -1117,24 +1136,6 @@
       }
      ],
      "topic": "freehold-collection-waitlist"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "items": [
-    {
-     "project": "Realio",
-     "title": "Derek: stolen RIO that was not staked waits for the FBI investigation",
-     "text": "Asked about RIO held on Ethereum or BNB Chain without staking, Derek Boirun said that if those coins were stolen, holders will have to wait for the conclusion of the FBI investigation.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7173,
-       "ts": "2026-11-24T16:32:00Z"
-      }
-     ]
     }
    ]
   }
