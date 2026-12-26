@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-26T11:27:50Z",
+ "updated": "2026-12-26T17:27:10Z",
  "days": [
   {
    "date": "2026-12-26",
-   "items": []
+   "items": [
+    {
+     "project": "Freehold",
+     "title": "Freehold wallet uses the same RIO deposit address on every supported chain",
+     "text": "Asked why the BSC receive screen shows an Ethereum logo, Derek says the wallet address is the same on all chains RIO can be deposited on, so holders moving RIO from an exchange need not worry about the logo.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Freehold Official",
+       "msg": 7671,
+       "ts": "2026-12-26T17:22:00Z"
+      }
+     ]
+    },
+    {
+     "project": "Realio",
+     "title": "Derek: never send RIO from one exchange straight to another",
+     "text": "Derek advises holders never to withdraw from an exchange directly to another exchange's deposit address, and to withdraw first to a self-custody address they control.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67756,
+       "ts": "2026-12-26T15:53:00Z"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-25",
