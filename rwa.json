@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-25T05:30:02Z",
+ "updated": "2026-12-26T05:28:54Z",
  "days": [
+  {
+   "date": "2026-12-26",
+   "items": []
+  },
   {
    "date": "2026-12-25",
    "items": []
@@ -380,10 +384,6 @@
      "topic": "sec-exemption-senate-pushback"
     }
    ]
-  },
-  {
-   "date": "2026-11-26",
-   "items": []
   }
  ]
 }
