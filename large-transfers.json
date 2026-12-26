@@ -1,70 +1,109 @@
 {
- "as_of": "2026-12-25T12:54:26Z",
+ "as_of": "2026-12-26T12:13:04Z",
  "threshold_rio": 100000,
  "window_days": 30,
- "window_start": "2026-11-25T12:54:26Z",
+ "window_start": "2026-11-26T12:13:04Z",
  "source": "Public keyless endpoints, see fetch_large_transfers.py. Labels from holders.json and known bridge, module and treasury addresses.",
  "chains": {
   "bnb": {
-   "cursor": 141412044,
+   "cursor": 141598415,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1795611266,
-   "updated": "2026-12-25T12:54:26Z",
-   "seconds": 9.2
+   "coverage_from": 1795695184,
+   "updated": "2026-12-26T12:13:04Z",
+   "seconds": 13.7
   },
   "eth": {
-   "cursor": 26707502,
+   "cursor": 26714448,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1795611266,
-   "updated": "2026-12-25T12:54:26Z",
-   "seconds": 3.3
+   "coverage_from": 1795695184,
+   "updated": "2026-12-26T12:13:04Z",
+   "seconds": 7.3
   },
   "base": {
-   "cursor": 75064592,
+   "cursor": 75484228,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1795611266,
-   "updated": "2026-12-25T12:54:26Z",
-   "seconds": 1.0
+   "coverage_from": 1795695184,
+   "updated": "2026-12-26T12:13:04Z",
+   "seconds": 5.1
   },
   "solana": {
    "cursor": "4jeRcZH93ZwDEtA9bCkaZ8eBGFZe61bjzCuh12rMKMgjRTUF2xLfVsjwMU9BVnc74yxpNjaxny1TjygCAkMqyDG",
    "source": "https://api.mainnet-beta.solana.com",
    "status": "ok",
-   "coverage_from": 1795611266,
-   "updated": "2026-12-25T12:54:26Z",
-   "seconds": 0.2
+   "coverage_from": 1795695184,
+   "updated": "2026-12-26T12:13:04Z",
+   "seconds": 0.3
   },
   "algorand": {
-   "cursor": 68212946,
+   "cursor": 68243031,
    "source": "https://mainnet-idx.algonode.cloud",
    "status": "ok",
-   "coverage_from": 1795611266,
-   "updated": "2026-12-25T12:54:26Z",
-   "seconds": 0.2
+   "coverage_from": 1795695184,
+   "updated": "2026-12-26T12:13:04Z",
+   "seconds": 0.3
   },
   "stellar": {
-   "cursor": 66182370,
+   "cursor": 66199153,
    "source": "https://rpc.lightsail.network",
    "status": "ok",
-   "coverage_from": 1795611266,
-   "updated": "2026-12-25T12:54:26Z",
-   "seconds": 0.5
+   "coverage_from": 1795695184,
+   "updated": "2026-12-26T12:13:04Z",
+   "seconds": 0.8
   },
   "native": {
-   "cursor": 21190794,
+   "cursor": 21205689,
    "source": "https://rpc.realio.network",
-   "block_time_s": 5.65,
-   "exact_time_from_height": 21090794,
+   "block_time_s": 5.647,
+   "exact_time_from_height": 21105689,
    "status": "ok",
-   "coverage_from": 1795611266,
-   "updated": "2026-12-25T12:54:26Z",
-   "seconds": 2.9
+   "coverage_from": 1795695184,
+   "updated": "2026-12-26T12:13:04Z",
+   "seconds": 1.0
   }
  },
  "transfers": [
+  {
+   "id": "bnb:0xd58c2612d192d9929d0c8986a728d75a5a8b7b80258316a05f044b61e5ce77a6:156",
+   "chain": "bnb",
+   "ts": 1798247232,
+   "amount": 4322594.5,
+   "from": "0x8dac80ce96f69f9762bc450faa4d7fbd5891ae18",
+   "to": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+   "tx": "0xd58c2612d192d9929d0c8986a728d75a5a8b7b80258316a05f044b61e5ce77a6",
+   "block": 141509676,
+   "kind": "exchange",
+   "from_label": "KuCoin",
+   "to_label": "KuCoin"
+  },
+  {
+   "id": "bnb:0x4271eb27242a0968ec88001a1d4d5df5dc14c2246c646b7654ab975b960a7a7f:375",
+   "chain": "bnb",
+   "ts": 1798229341,
+   "amount": 265062.17,
+   "from": "0x37074c5c3f3afb1ac9deff1e7328065fc2480af5",
+   "to": "0x83caf3f651736f863b4fedc138f0865584bfb445",
+   "tx": "0x4271eb27242a0968ec88001a1d4d5df5dc14c2246c646b7654ab975b960a7a7f",
+   "block": 141469928,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
+  {
+   "id": "bnb:0x9d76585ec8200860a5d2430e2d0fb066734c5367a26d5b9dfe061b0704223b78:72",
+   "chain": "bnb",
+   "ts": 1798215342,
+   "amount": 5409169.6,
+   "from": "0x17a30350771d02409046a683b18fe1c13ccfc4a8",
+   "to": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+   "tx": "0x9d76585ec8200860a5d2430e2d0fb066734c5367a26d5b9dfe061b0704223b78",
+   "block": 141438834,
+   "kind": "exchange",
+   "from_label": "KuCoin",
+   "to_label": "KuCoin"
+  },
   {
    "id": "eth:0x0bafd81ae7da9e4e3902c0819130b0faafc9320917b1c370056daffa47a29293:55",
    "chain": "eth",
@@ -5539,19 +5578,6 @@
    "block": 26515098,
    "kind": "wallet",
    "from_label": null,
-   "to_label": null
-  },
-  {
-   "id": "bnb:0x6f6b0539c4f9cd7d706ee0e88daf7e40bcf9a6527b42dbda2e647905f72507f2:183",
-   "chain": "bnb",
-   "ts": 1795621929,
-   "amount": 100000.0,
-   "from": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
-   "to": "0xcded3bb9d2dc98f6e4e772095b48051acfb84df9",
-   "tx": "0x6f6b0539c4f9cd7d706ee0e88daf7e40bcf9a6527b42dbda2e647905f72507f2",
-   "block": 135681992,
-   "kind": "withdrawal",
-   "from_label": "KuCoin",
    "to_label": null
   }
  ]
