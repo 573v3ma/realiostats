@@ -1,70 +1,109 @@
 {
- "as_of": "2026-12-26T12:13:04Z",
+ "as_of": "2026-12-27T12:26:33Z",
  "threshold_rio": 100000,
  "window_days": 30,
- "window_start": "2026-11-26T12:13:04Z",
+ "window_start": "2026-11-27T12:26:33Z",
  "source": "Public keyless endpoints, see fetch_large_transfers.py. Labels from holders.json and known bridge, module and treasury addresses.",
  "chains": {
   "bnb": {
-   "cursor": 141598415,
+   "cursor": 141792143,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1795695184,
-   "updated": "2026-12-26T12:13:04Z",
-   "seconds": 13.7
+   "coverage_from": 1795782393,
+   "updated": "2026-12-27T12:26:33Z",
+   "seconds": 2.3
   },
   "eth": {
-   "cursor": 26714448,
+   "cursor": 26721654,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1795695184,
-   "updated": "2026-12-26T12:13:04Z",
-   "seconds": 7.3
+   "coverage_from": 1795782393,
+   "updated": "2026-12-27T12:26:33Z",
+   "seconds": 1.0
   },
   "base": {
-   "cursor": 75484228,
+   "cursor": 75920181,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1795695184,
-   "updated": "2026-12-26T12:13:04Z",
-   "seconds": 5.1
+   "coverage_from": 1795782393,
+   "updated": "2026-12-27T12:26:33Z",
+   "seconds": 0.6
   },
   "solana": {
    "cursor": "4jeRcZH93ZwDEtA9bCkaZ8eBGFZe61bjzCuh12rMKMgjRTUF2xLfVsjwMU9BVnc74yxpNjaxny1TjygCAkMqyDG",
    "source": "https://api.mainnet-beta.solana.com",
    "status": "ok",
-   "coverage_from": 1795695184,
-   "updated": "2026-12-26T12:13:04Z",
-   "seconds": 0.3
+   "coverage_from": 1795782393,
+   "updated": "2026-12-27T12:26:33Z",
+   "seconds": 1.5
   },
   "algorand": {
-   "cursor": 68243031,
+   "cursor": 68274178,
    "source": "https://mainnet-idx.algonode.cloud",
    "status": "ok",
-   "coverage_from": 1795695184,
-   "updated": "2026-12-26T12:13:04Z",
-   "seconds": 0.3
+   "coverage_from": 1795782393,
+   "updated": "2026-12-27T12:26:33Z",
+   "seconds": 0.1
   },
   "stellar": {
-   "cursor": 66199153,
+   "cursor": 66216587,
    "source": "https://rpc.lightsail.network",
    "status": "ok",
-   "coverage_from": 1795695184,
-   "updated": "2026-12-26T12:13:04Z",
-   "seconds": 0.8
+   "coverage_from": 1795782393,
+   "updated": "2026-12-27T12:26:33Z",
+   "seconds": 0.5
   },
   "native": {
-   "cursor": 21205689,
+   "cursor": 21221169,
    "source": "https://rpc.realio.network",
-   "block_time_s": 5.647,
-   "exact_time_from_height": 21105689,
+   "block_time_s": 5.643,
+   "exact_time_from_height": 21121169,
    "status": "ok",
-   "coverage_from": 1795695184,
-   "updated": "2026-12-26T12:13:04Z",
-   "seconds": 1.0
+   "coverage_from": 1795782393,
+   "updated": "2026-12-27T12:26:33Z",
+   "seconds": 0.5
   }
  },
  "transfers": [
+  {
+   "id": "eth:0x2968548d4ed9dfac0fbd14258a74012d8db4925d4847870d41b9ae06a8d0f8cb:606",
+   "chain": "eth",
+   "ts": 1798368083,
+   "amount": 140000.0,
+   "from": "0xb772d2b3cf9e7cc65b875a6a99bc647ba816cdb2",
+   "to": "0xb20d7d1a5854f4b1af840b1738cea1f80d6fb24d",
+   "tx": "0x2968548d4ed9dfac0fbd14258a74012d8db4925d4847870d41b9ae06a8d0f8cb",
+   "block": 26721133,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
+  {
+   "id": "bnb:0x171e60132ebe1aeef3538f56a0eaf4524f0fc387d04b84033353076bd522c2a2:368",
+   "chain": "bnb",
+   "ts": 1798343521,
+   "amount": 122042.11,
+   "from": "0x11590ec507754daf66f00bbf6c7134faa0eaa674",
+   "to": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
+   "tx": "0x171e60132ebe1aeef3538f56a0eaf4524f0fc387d04b84033353076bd522c2a2",
+   "block": 141723531,
+   "kind": "deposit",
+   "from_label": null,
+   "to_label": "MEXC"
+  },
+  {
+   "id": "bnb:0x38c22ebf5a2e0160e978001cad34f613c814a0e7a5b9a301ccb91ad483ef3160:99",
+   "chain": "bnb",
+   "ts": 1798343344,
+   "amount": 122042.11,
+   "from": "0x4e5bc1cd2c421ecfef65395b3237f90a97178c55",
+   "to": "0x11590ec507754daf66f00bbf6c7134faa0eaa674",
+   "tx": "0x38c22ebf5a2e0160e978001cad34f613c814a0e7a5b9a301ccb91ad483ef3160",
+   "block": 141723138,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
   {
    "id": "bnb:0xd58c2612d192d9929d0c8986a728d75a5a8b7b80258316a05f044b61e5ce77a6:156",
    "chain": "bnb",
