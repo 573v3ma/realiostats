@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-26T05:28:54Z",
+ "updated": "2026-12-27T05:29:29Z",
  "days": [
+  {
+   "date": "2026-12-27",
+   "items": []
+  },
   {
    "date": "2026-12-26",
    "items": []
@@ -365,23 +369,6 @@
      },
      "score": 1,
      "topic": "tokenized-stock-holders"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "items": [
-    {
-     "tag": "REGULATION",
-     "title": "Senate Democrats ask the SEC to withdraw its tokenized stock exemption",
-     "why": "Freehold issues tokenized assets from the US, and this push shows the SEC's lighter rules for tokenized securities are still politically contested and could be reversed.",
-     "source": {
-      "outlet": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/senate-democrats-urge-sec-to-scrap-crypto-tokenized-stock-exemptions",
-      "published": "2026-11-26T04:24:45Z"
-     },
-     "score": 3,
-     "topic": "sec-exemption-senate-pushback"
     }
    ]
   }
