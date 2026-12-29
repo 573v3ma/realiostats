@@ -1,19 +1,38 @@
 {
- "updated": "2026-12-29T17:27:56Z",
+ "updated": "2026-12-29T23:27:42Z",
  "days": [
   {
    "date": "2026-12-29",
    "items": [
     {
      "project": "Realio",
-     "title": "Derek confirms Algorand RIO holders wait for the bridge, not the Freehold claims",
-     "text": "Asked whether RIO holders on Algorand have to wait for the bridge and are not affected by the claims process on Freehold, Derek confirmed that this is correct. No date for the bridge was given.",
+     "title": "Derek: no change in plans for Algorand and Stellar RIO holders",
+     "text": "Asked whether Algorand RIO holders wait for the bridge rather than the Freehold claims, Derek confirmed it. Asked later about self-custody holders on Stellar and Algorand, he said there is no change in current plans. No date for the bridge was given.",
      "sources": [
       {
        "kind": "tg",
        "chat": "Realio Network Official",
        "msg": 67804,
        "ts": "2026-12-29T15:55:00Z"
+      },
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67819,
+       "ts": "2026-12-29T19:02:00Z"
+      }
+     ]
+    },
+    {
+     "project": "Realio",
+     "title": "Derek says the Realio Network EVM is still permissioned while it is built out",
+     "text": "Discussing recent bridge and infrastructure hacks elsewhere, Derek noted that the Realio Network EVM is still permissioned while the team builds it out, which he called an awkward security benefit.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67811,
+       "ts": "2026-12-29T17:46:00Z"
       }
      ]
     }
