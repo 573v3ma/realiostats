@@ -1,70 +1,164 @@
 {
- "as_of": "2026-12-28T15:16:26Z",
+ "as_of": "2026-12-29T14:20:09Z",
  "threshold_rio": 100000,
  "window_days": 30,
- "window_start": "2026-11-28T15:16:26Z",
+ "window_start": "2026-11-29T14:20:09Z",
  "source": "Public keyless endpoints, see fetch_large_transfers.py. Labels from holders.json and known bridge, module and treasury addresses.",
  "chains": {
   "bnb": {
-   "cursor": 142006394,
+   "cursor": 142190756,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1795878986,
-   "updated": "2026-12-28T15:16:26Z",
+   "coverage_from": 1795962009,
+   "updated": "2026-12-29T14:20:09Z",
    "seconds": 10.9
   },
   "eth": {
-   "cursor": 26729655,
+   "cursor": 26736527,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1795878986,
-   "updated": "2026-12-28T15:16:26Z",
-   "seconds": 4.6
+   "coverage_from": 1795962009,
+   "updated": "2026-12-29T14:20:09Z",
+   "seconds": 4.4
   },
   "base": {
-   "cursor": 76403210,
+   "cursor": 76818322,
    "source": "alchemy",
    "status": "ok",
-   "coverage_from": 1795878986,
-   "updated": "2026-12-28T15:16:26Z",
+   "coverage_from": 1795962009,
+   "updated": "2026-12-29T14:20:09Z",
    "seconds": 2.0
   },
   "solana": {
    "cursor": "4jeRcZH93ZwDEtA9bCkaZ8eBGFZe61bjzCuh12rMKMgjRTUF2xLfVsjwMU9BVnc74yxpNjaxny1TjygCAkMqyDG",
    "source": "https://api.mainnet-beta.solana.com",
    "status": "ok",
-   "coverage_from": 1795878986,
-   "updated": "2026-12-28T15:16:26Z",
-   "seconds": 2.1
+   "coverage_from": 1795962009,
+   "updated": "2026-12-29T14:20:09Z",
+   "seconds": 0.2
   },
   "algorand": {
-   "cursor": 68308692,
+   "cursor": 68338240,
    "source": "https://mainnet-idx.algonode.cloud",
    "status": "ok",
-   "coverage_from": 1795878986,
-   "updated": "2026-12-28T15:16:26Z",
+   "coverage_from": 1795962009,
+   "updated": "2026-12-29T14:20:09Z",
    "seconds": 0.2
   },
   "stellar": {
-   "cursor": 66235906,
+   "cursor": 66252508,
    "source": "https://rpc.lightsail.network",
    "status": "ok",
-   "coverage_from": 1795878986,
-   "updated": "2026-12-28T15:16:26Z",
-   "seconds": 0.7
+   "coverage_from": 1795962009,
+   "updated": "2026-12-29T14:20:09Z",
+   "seconds": 1.1
   },
   "native": {
-   "cursor": 21238309,
+   "cursor": 21253032,
    "source": "https://rpc.realio.network",
-   "block_time_s": 5.639,
-   "exact_time_from_height": 21138309,
+   "block_time_s": 5.638,
+   "exact_time_from_height": 21153032,
    "status": "ok",
-   "coverage_from": 1795878986,
-   "updated": "2026-12-28T15:16:26Z",
-   "seconds": 2.3
+   "coverage_from": 1795962009,
+   "updated": "2026-12-29T14:20:09Z",
+   "seconds": 1.6
   }
  },
  "transfers": [
+  {
+   "id": "bnb:0x72071bd2bc47f4af100a585fa061fcc080a72ebdf3e43302545c12c588d37238:1955",
+   "chain": "bnb",
+   "ts": 1798550703,
+   "amount": 198272.11,
+   "from": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
+   "to": "0xc7024baee7bf8a32845e599766a597aadf971f00",
+   "tx": "0x72071bd2bc47f4af100a585fa061fcc080a72ebdf3e43302545c12c588d37238",
+   "block": 142183417,
+   "kind": "withdrawal",
+   "from_label": "MEXC",
+   "to_label": null
+  },
+  {
+   "id": "bnb:0x2ee3f67bd12b8f70763dad7f6f114fcd95fd5814c5ec95e06ccfdf90de494197:533",
+   "chain": "bnb",
+   "ts": 1798545726,
+   "amount": 102475.18,
+   "from": "0xa0f1fe804a6a0bacbb89717139c039f26c6af8e2",
+   "to": "0x807a0e36cb17f60abed543ed4dc759248b77a781",
+   "tx": "0x2ee3f67bd12b8f70763dad7f6f114fcd95fd5814c5ec95e06ccfdf90de494197",
+   "block": 142172362,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
+  {
+   "id": "eth:0x6daaeb1e981c2552935c1a8aebaff83640f898890e7592ef00b8f193c1ff5454:1015",
+   "chain": "eth",
+   "ts": 1798530983,
+   "amount": 100000.0,
+   "from": "0xb279c457d0d129b95f3928ac84991221e2319ce1",
+   "to": "0x4fa1fef43a89cdb9d3c56a2b534bacf0c7d07a83",
+   "tx": "0x6daaeb1e981c2552935c1a8aebaff83640f898890e7592ef00b8f193c1ff5454",
+   "block": 26734619,
+   "kind": "wallet",
+   "from_label": null,
+   "to_label": null
+  },
+  {
+   "id": "bnb:0x2330eea546ca0cd01113811d4fddf7ccad663b360861a3647f034f390dd5c493:415",
+   "chain": "bnb",
+   "ts": 1798508759,
+   "amount": 798212.0,
+   "from": "0x0000000000000000000000000000000000000000",
+   "to": "0xb677636c7904ae8b9da29855792c1d2d2b72c66d",
+   "tx": "0x2330eea546ca0cd01113811d4fddf7ccad663b360861a3647f034f390dd5c493",
+   "block": 142090280,
+   "kind": "bridge_in",
+   "from_label": "Bridge mint",
+   "to_label": null,
+   "pair": "native:2150078D262B435B10A1024F462DBBFCF6E95B93C1763DCEB9CB4D64C48AB8B5:0:1"
+  },
+  {
+   "id": "native:2150078D262B435B10A1024F462DBBFCF6E95B93C1763DCEB9CB4D64C48AB8B5:0:1",
+   "chain": "native",
+   "ts": 1798508727,
+   "amount": 798212.0,
+   "from": "realio1kemkxmreqjhgh8dznp2hjtqa954h93nd9yp95s",
+   "to": "realio1zlefkpe3g0vvm9a4h0jf9000lmqutlh9jzcavp",
+   "tx": "2150078D262B435B10A1024F462DBBFCF6E95B93C1763DCEB9CB4D64C48AB8B5",
+   "block": 21244999,
+   "msg": "MsgBridgeOut",
+   "kind": "bridge_out",
+   "from_label": null,
+   "to_label": "Bridge burn",
+   "pair": "bnb:0x2330eea546ca0cd01113811d4fddf7ccad663b360861a3647f034f390dd5c493:415"
+  },
+  {
+   "id": "bnb:0x09f540563d4bc5193ef3e7d507eccab335d25b33c9dde84ab3b0f49c1c756c8b:50",
+   "chain": "bnb",
+   "ts": 1798494219,
+   "amount": 163036.9,
+   "from": "0x53f78a071d04224b8e254e243fffc6d9f2f3fa23",
+   "to": "0x20ac5b6f5d7cc0fd93e9d553bbf2d3e567ddaaa9",
+   "tx": "0x09f540563d4bc5193ef3e7d507eccab335d25b33c9dde84ab3b0f49c1c756c8b",
+   "block": 142057981,
+   "kind": "withdrawal",
+   "from_label": "KuCoin",
+   "to_label": null
+  },
+  {
+   "id": "bnb:0x645246618ff96576fb882a3bcc278999395de093294482a9a81d59b0d19dcd0a:54",
+   "chain": "bnb",
+   "ts": 1798477565,
+   "amount": 195163.46,
+   "from": "0x4982085c9e2f89f2ecb8131eca71afad896e89cb",
+   "to": "0xb68d9755e445732f2ed17859d0b744fefdae55d6",
+   "tx": "0x645246618ff96576fb882a3bcc278999395de093294482a9a81d59b0d19dcd0a",
+   "block": 142020977,
+   "kind": "withdrawal",
+   "from_label": "MEXC",
+   "to_label": null
+  },
   {
    "id": "bnb:0x2f1334b42a24ae88cad58fae99bd09f6127a42fc1c4072b96123b138fe43d826:167",
    "chain": "bnb",
@@ -5683,51 +5777,6 @@
    "from_label": null,
    "to_label": "Bridge burn",
    "pair": "bnb:0x9a0438b1de6785c0777efc11ab513e15920fc3b46243130aa0a8ad3764ef2f46:276"
-  },
-  {
-   "id": "native:7CF5B65846072FD4E6D815EBF75F910F1C3FED4ADCA0C92673CA0342D3BAF655:0:1",
-   "chain": "native",
-   "ts": 1795938019,
-   "amount": 100000.0,
-   "from": "realio1zlefkpe3g0vvm9a4h0jf9000lmqutlh9jzcavp",
-   "to": "realio1suegvq76k9pz3qh6lr6awq7ttw3hyq4um45pje",
-   "tx": "7CF5B65846072FD4E6D815EBF75F910F1C3FED4ADCA0C92673CA0342D3BAF655",
-   "block": 20790479,
-   "msg": "MsgBridgeIn",
-   "src_tx": "0x6769e85bc77d63e4b5d22b831de45937b0828b885994fa2a6c1b3261d7b5b2f8",
-   "kind": "bridge_in",
-   "from_label": "Bridge mint",
-   "to_label": null,
-   "pair": "eth:0x6769e85bc77d63e4b5d22b831de45937b0828b885994fa2a6c1b3261d7b5b2f8:32",
-   "pair_exact": true
-  },
-  {
-   "id": "eth:0x6769e85bc77d63e4b5d22b831de45937b0828b885994fa2a6c1b3261d7b5b2f8:32",
-   "chain": "eth",
-   "ts": 1795937951,
-   "amount": 100000.0,
-   "from": "0x87328603dab1422882faf8f5d703cb5ba37202bc",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0x6769e85bc77d63e4b5d22b831de45937b0828b885994fa2a6c1b3261d7b5b2f8",
-   "block": 26519471,
-   "kind": "bridge_out",
-   "from_label": null,
-   "to_label": "Bridge burn",
-   "pair": "native:7CF5B65846072FD4E6D815EBF75F910F1C3FED4ADCA0C92673CA0342D3BAF655:0:1",
-   "pair_exact": true
-  },
-  {
-   "id": "eth:0xa2478664809a52f09c1b579dc398312667048471812a2b9c6262a9b9b011a5c4:578",
-   "chain": "eth",
-   "ts": 1795885331,
-   "amount": 110272.84,
-   "from": "0xddce5918f67c7d1998b728b7463943385439bba1",
-   "to": "0xf61ef89ba5b5f16d1c6432fa2673f732477d3eb7",
-   "tx": "0xa2478664809a52f09c1b579dc398312667048471812a2b9c6262a9b9b011a5c4",
-   "block": 26515098,
-   "kind": "wallet",
-   "from_label": null,
-   "to_label": null
   }
  ]
 }
