@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-29T11:27:27Z",
+ "updated": "2026-12-29T17:27:56Z",
  "days": [
   {
    "date": "2026-12-29",
-   "items": []
+   "items": [
+    {
+     "project": "Realio",
+     "title": "Derek confirms Algorand RIO holders wait for the bridge, not the Freehold claims",
+     "text": "Asked whether RIO holders on Algorand have to wait for the bridge and are not affected by the claims process on Freehold, Derek confirmed that this is correct. No date for the bridge was given.",
+     "sources": [
+      {
+       "kind": "tg",
+       "chat": "Realio Network Official",
+       "msg": 67804,
+       "ts": "2026-12-29T15:55:00Z"
+      }
+     ]
+    }
+   ]
   },
   {
    "date": "2026-12-28",
