@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-30T05:29:07Z",
+ "updated": "2026-12-31T05:29:49Z",
  "days": [
+  {
+   "date": "2026-12-31",
+   "items": []
+  },
   {
    "date": "2026-12-30",
    "items": []
@@ -342,10 +346,6 @@
      "topic": "tokenized-stocks-weekly-drop"
     }
    ]
-  },
-  {
-   "date": "2026-12-01",
-   "items": []
   }
  ]
 }
