@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-30T23:27:36Z",
+ "updated": "2026-12-31T05:29:35Z",
  "days": [
+  {
+   "date": "2026-12-31",
+   "items": []
+  },
   {
    "date": "2026-12-30",
    "items": []
@@ -1014,37 +1018,6 @@
       }
      ],
      "topic": "freehold-passkeys"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Legacy platform password reset is still being worked on, not a quick fix",
-     "text": "Asked about retrieving or resetting legacy platform passwords, Derek says it is not available yet but is being worked on. He explains it is a clear target for fraudulent account claims, so it will not be a quick update.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Freehold Official",
-       "msg": 7314,
-       "ts": "2026-12-01T15:20:00Z"
-      }
-     ]
-    },
-    {
-     "project": "Realio",
-     "title": "Derek says Realio is now mostly EVM focused, not Algorand",
-     "text": "Asked whether Realio still uses Algorand tokens, Derek replied not really and said the project is mostly EVM focused now.",
-     "sources": [
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 66838,
-       "ts": "2026-12-01T02:19:00Z"
-      }
-     ]
     }
    ]
   }
