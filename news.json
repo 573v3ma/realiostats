@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-31T23:27:24Z",
+ "updated": "2027-01-01T05:28:53Z",
  "days": [
+  {
+   "date": "2027-01-01",
+   "items": []
+  },
   {
    "date": "2026-12-31",
    "items": []
@@ -978,46 +982,6 @@
        "ts": "2026-12-03T19:15:00Z"
       }
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "items": [
-    {
-     "project": "Freehold",
-     "title": "Claims Dashboard: email verification option coming for users without legacy passwords",
-     "text": "The team is building a way to connect a legacy Realio Investment Platform account to the Claims Dashboard with a code sent to the registered email, so the original password is no longer needed. It will be announced when ready. Only use the official Freehold apps and ignore anyone offering claim help.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "realio_network",
-       "id": "2128133593582981577",
-       "ts": "2026-12-02T14:26:02Z"
-      },
-      {
-       "kind": "tg",
-       "chat": "Realio Network Official",
-       "msg": 66861,
-       "ts": "2026-12-02T14:23:00Z"
-      }
-     ],
-     "key": true,
-     "topic": "freehold-claims-portal"
-    },
-    {
-     "project": "Freehold",
-     "title": "Freehold now supports passkeys for signing in",
-     "text": "Freehold accounts can now be accessed with passkeys, which the team describes as a simpler and more secure way to sign in. New features, improvements and releases are listed in the Freehold Changelog.",
-     "sources": [
-      {
-       "kind": "x",
-       "handle": "freehold_wallet",
-       "id": "2128194988676919629",
-       "ts": "2026-12-02T18:29:59Z"
-      }
-     ],
-     "topic": "freehold-passkeys"
     }
    ]
   }
